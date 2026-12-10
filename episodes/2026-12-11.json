@@ -1,0 +1,407 @@
+{
+ "date": "2026-12-11",
+ "title": "Dec 11: Laptops Made for AI Agents / Worry About AI at Work",
+ "pubdate": "Fri, 11 Dec 2026 04:25:00 +0900",
+ "summary_ja": [
+  "12月11日の英語ニュースです。今日の話題は2つです。",
+  "1つ目は、アメリカのパソコンメーカー、HPの新しいノートパソコンです。AIエージェントが、ふたを閉じても動き続けるように作られています。AIをいくつも同時に動かすと、パソコンが遅くなり、電池も早く減るという課題に応えるものです。",
+  "2つ目は、AIと職場の不安についての調査です。保険会社のバイタリティが、日本を含む5か国の、およそ9000人の働く人に聞きました。AIへの不安が強い人は、うまく働けない日が年に約28日多い、という結果です。",
+  "それでは英語で聞いてみましょう。"
+ ],
+ "vocab": [
+  {
+   "word": "ship",
+   "ja": "（商品を）出荷する、発売する",
+   "example": "The company will ship the new phone in May."
+  },
+  {
+   "word": "performance",
+   "ja": "性能、働きぶり",
+   "example": "The new computer has better performance."
+  },
+  {
+   "word": "survey",
+   "ja": "調査、アンケート",
+   "example": "We did a survey of our customers."
+  },
+  {
+   "word": "productive",
+   "ja": "生産的な、仕事がはかどる",
+   "example": "I am more productive in the morning."
+  },
+  {
+   "word": "concern",
+   "ja": "心配、不安",
+   "example": "My biggest concern is the cost."
+  }
+ ],
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "Hello and Today's Topics",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Hello, everyone. Welcome to Easy English, Construction and AI News. I'm Emma."
+    ],
+    [
+     "Mike",
+     "And I'm Mike. It's Friday, December 11th."
+    ],
+    [
+     "Emma",
+     "We have two stories today, Mike."
+    ],
+    [
+     "Mike",
+     "Great. What's the first one?"
+    ],
+    [
+     "Emma",
+     "The first story is about new laptops from HP. They are made for AI agents."
+    ],
+    [
+     "Mike",
+     "Laptops for AI agents. OK. And the second story?"
+    ],
+    [
+     "Emma",
+     "The second story is about a big survey. It asks how workers feel about AI."
+    ],
+    [
+     "Mike",
+     "That sounds close to our daily work. Let's start."
+    ]
+   ],
+   "start": 89.8
+  },
+  {
+   "id": "hp",
+   "title": "HP: Laptops That Keep Working for AI Agents",
+   "refs": [
+    [
+     "TechRadar：HP、常に動くAIエージェント向けの「Agentic PC」3機種を発表（12/10、英語）",
+     "https://www.techradar.com/pro/hp-says-ai-pcs-arent-enough-so-its-just-announced-three-new-agentic-pcs"
+    ]
+   ],
+   "lines": [
+    [
+     "Emma",
+     "Our first story is about HP. HP is a big American computer company."
+    ],
+    [
+     "Mike",
+     "Yes, I know HP. They make laptops and printers."
+    ],
+    [
+     "Emma",
+     "Right. This week, HP held a big event. There, it showed a new kind of laptop."
+    ],
+    [
+     "Mike",
+     "What kind of laptop?"
+    ],
+    [
+     "Emma",
+     "HP calls it an agentic PC. It is a laptop made for AI agents."
+    ],
+    [
+     "Mike",
+     "Can you explain AI agents again?"
+    ],
+    [
+     "Emma",
+     "Sure. An AI agent is a program that does tasks for you, step by step. For example, it can sort your email or make a report."
+    ],
+    [
+     "Mike",
+     "OK. And many people want to run AI agents on their own computer."
+    ],
+    [
+     "Emma",
+     "Yes. But there is a problem. AI agents use a lot of power. They make the computer work hard."
+    ],
+    [
+     "Mike",
+     "So the laptop gets slow?"
+    ],
+    [
+     "Emma",
+     "Yes, exactly. HP tested this. When many agents ran at the same time, other apps got about thirty six percent slower."
+    ],
+    [
+     "Mike",
+     "Thirty six percent. That's a big drop in performance."
+    ],
+    [
+     "Emma",
+     "And the battery is a problem too. The company says battery life can drop by up to half."
+    ],
+    [
+     "Mike",
+     "Half! So you mean the laptop gets slow, and the battery runs out fast."
+    ],
+    [
+     "Emma",
+     "Yes. That is the problem HP wants to solve."
+    ],
+    [
+     "Mike",
+     "How does the new laptop solve it?"
+    ],
+    [
+     "Emma",
+     "First, the agents can keep working when you close the laptop. The screen is closed, but the work goes on."
+    ],
+    [
+     "Mike",
+     "Interesting. So I can close my laptop and go to lunch. And my agent keeps working?"
+    ],
+    [
+     "Emma",
+     "That's the idea. Second, there is a new system inside. It watches memory, power, and heat all the time."
+    ],
+    [
+     "Mike",
+     "Like a manager for the computer."
+    ],
+    [
+     "Emma",
+     "Good way to say it. The system helps keep the performance high."
+    ],
+    [
+     "Mike",
+     "Is there anything else?"
+    ],
+    [
+     "Emma",
+     "Yes, one more thing. There is a service called Adaptive Compute. When the laptop needs help, it sends some work to the cloud."
+    ],
+    [
+     "Mike",
+     "The cloud. You mean big computers on the internet?"
+    ],
+    [
+     "Emma",
+     "Yes. Or to the company's own servers. So the laptop does not have to do everything alone."
+    ],
+    [
+     "Mike",
+     "When can people buy these laptops?"
+    ],
+    [
+     "Emma",
+     "HP will ship the first two models in March next year. It will ship a third model by summer."
+    ],
+    [
+     "Mike",
+     "So the first ones ship in March. How much will they cost?"
+    ],
+    [
+     "Emma",
+     "We don't know yet. HP has not shared the price."
+    ],
+    [
+     "Mike",
+     "Why does this story matter, Emma?"
+    ],
+    [
+     "Emma",
+     "I think it shows a change. Before, we used AI in a chat window. Now, AI agents may work for us all day."
+    ],
+    [
+     "Mike",
+     "So computers need to change for AI agents, not only for people."
+    ],
+    [
+     "Emma",
+     "Yes, exactly. But the performance numbers come from HP's own tests. We will see how the laptops work in real offices."
+    ]
+   ],
+   "start": 134.64
+  },
+  {
+   "id": "vitality",
+   "title": "Vitality: Worry About AI and Lost Work Time",
+   "refs": [
+    [
+     "Vitality：AIへの不安が最も強い社員は、生産的に働ける時間を年に5週間多く失う（12/8、英語）",
+     "https://www.vitality.co.uk/media/workers-most-anxious-about-ai-lose-extra-five-weeks-of-productive-work/"
+    ]
+   ],
+   "lines": [
+    [
+     "Emma",
+     "Now, our second story. It is about a new survey on AI and workers."
+    ],
+    [
+     "Mike",
+     "Who did the survey?"
+    ],
+    [
+     "Emma",
+     "A health insurance company called Vitality. It worked with a research group called RAND Europe."
+    ],
+    [
+     "Mike",
+     "How many people did they ask?"
+    ],
+    [
+     "Emma",
+     "About nine thousand workers in five countries. The countries are the UK, the US, Germany, Japan, and Singapore."
+    ],
+    [
+     "Mike",
+     "Oh, Japan is in the survey too. What did they find?"
+    ],
+    [
+     "Emma",
+     "Many workers say AI helps them. AI makes them more productive."
+    ],
+    [
+     "Mike",
+     "Productive. So they can do more work in less time."
+    ],
+    [
+     "Emma",
+     "Right. But many workers also have a concern about AI. They feel stress about it."
+    ],
+    [
+     "Mike",
+     "What kind of concern?"
+    ],
+    [
+     "Emma",
+     "Some people worry about losing their jobs. But in the UK, the biggest worry was something else."
+    ],
+    [
+     "Mike",
+     "What was it?"
+    ],
+    [
+     "Emma",
+     "The stress of starting to use AI. People worry about learning all the new tools."
+    ],
+    [
+     "Mike",
+     "I understand that. New tools come out every month. It is hard to learn them all."
+    ],
+    [
+     "Emma",
+     "Yes. And here is the main number. The company says workers with the most concern lose about twenty eight more productive days a year."
+    ],
+    [
+     "Mike",
+     "Twenty eight days. That's more than five weeks!"
+    ],
+    [
+     "Emma",
+     "Yes. The survey compares them with healthy workers who have low stress."
+    ],
+    [
+     "Mike",
+     "So you mean worry about AI can take away more than five weeks of good work time."
+    ],
+    [
+     "Emma",
+     "Yes, exactly. And most lost time is not days off. People come to work, but they cannot work well."
+    ],
+    [
+     "Mike",
+     "I see. They are at their desk, but their mind is busy with worry."
+    ],
+    [
+     "Emma",
+     "Right. The survey found another gap. Many more leaders than other workers say AI makes them productive."
+    ],
+    [
+     "Mike",
+     "So the bosses like AI more than their teams do."
+    ],
+    [
+     "Emma",
+     "That's what the survey shows. There were differences by country too."
+    ],
+    [
+     "Mike",
+     "How about Japan?"
+    ],
+    [
+     "Emma",
+     "In Japan, few workers said new technology gives them stress. Japan had the lowest number of the five countries."
+    ],
+    [
+     "Mike",
+     "Interesting. Why is that?"
+    ],
+    [
+     "Emma",
+     "The report does not say why. So we don't know."
+    ],
+    [
+     "Mike",
+     "What does the report say companies should do?"
+    ],
+    [
+     "Emma",
+     "It says this is mainly a management problem. It is about how a company brings in AI."
+    ],
+    [
+     "Mike",
+     "So the tool is not the problem. The way we start to use it is the problem."
+    ],
+    [
+     "Emma",
+     "Yes. The report says companies should find out where the concern is. Then they should give workers support."
+    ],
+    [
+     "Mike",
+     "That connects to yesterday's story. We talked about how to onboard an AI agent."
+    ],
+    [
+     "Emma",
+     "Good point. Today we see that people need good onboarding too. One more thing. These numbers come from the company's own survey, so let's read them with care."
+    ]
+   ],
+   "start": 352.93
+  },
+  {
+   "id": "wrapup",
+   "title": "Today's Three Points",
+   "refs": [],
+   "lines": [
+    [
+     "Mike",
+     "OK, Emma. Let's look back at today's points."
+    ],
+    [
+     "Emma",
+     "Point one. HP will ship new laptops made for AI agents in March."
+    ],
+    [
+     "Mike",
+     "Point two. Agents can slow down a laptop, so HP watches its power and sends some work to the cloud."
+    ],
+    [
+     "Emma",
+     "Point three. A survey says workers with strong concern about AI lose about five weeks of productive time."
+    ],
+    [
+     "Mike",
+     "So good support at work is important. Thank you, Emma. That's all for today."
+    ],
+    [
+     "Emma",
+     "Thank you for listening. Try listening one more time. See you tomorrow."
+    ]
+   ],
+   "start": 565.85
+  }
+ ],
+ "marks": {
+  "summary": 0.0,
+  "vocab": 44.15
+ },
+ "duration": 612.1
+}
