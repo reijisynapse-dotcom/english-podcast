@@ -1,0 +1,25 @@
+{
+ "base_url": "https://reijisynapse-dotcom.github.io/english-podcast/",
+ "show_title": "Easy English: Construction & AI News",
+ "author": "Easy English Podcast",
+ "description": "建設・不動産のDXや、海外のAI・テック、ビジネスの公開ニュースを、やさしい英語（TOEIC 500点前後、CEFR A2〜B1）の対話で紹介する英語学習用の番組です。日本語の要約と重要語句の解説つき。台本はAIが作成し、合成音声で読み上げています。正確な内容は参照記事をご確認ください。",
+ "voice_credit": "英語の音声: Kokoro-82M (Apache License 2.0) / 日本語の音声: VOICEVOX:青山龍星 (https://voicevox.hiroshiba.jp/)",
+ "audio_keep_days": 60,
+ "level": {
+  "toeic": 500,
+  "cefr": "A2-B1",
+  "max_words_per_sentence": 18,
+  "target_avg_words": 10,
+  "rare_zipf": 3.8
+ },
+ "english": {
+  "speakers": {"Emma": "af_heart", "Mike": "am_michael"},
+  "speed": 0.75,
+  "word_speed": 0.65
+ },
+ "voice": {
+  "model": "15.vvm",
+  "style_id": 13,
+  "speed": 1.0
+ }
+}
