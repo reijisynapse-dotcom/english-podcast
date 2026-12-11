@@ -1,0 +1,415 @@
+{
+ "date": "2026-12-12",
+ "title": "Dec 12: One System for Pipes and Ducts / Cooling for AI Data Centers",
+ "pubdate": "Sat, 12 Dec 2026 04:28:00 +0900",
+ "summary_ja": [
+  "12月12日の英語ニュースです。今日の話題は2つです。",
+  "1つ目は、アメリカのソフト会社、ストラタスの新製品「ファブオーエス」です。配管やダクトなどの部品を工場で作る会社向けに、設計から現場までを1つのシステムで管理します。",
+  "2つ目は、カーマン・インダストリーズという新しい会社です。AIを動かすデータセンターを冷やす機械を作っています。この会社は今週、約3億2000万ドルを集めました。",
+  "AIが広がるほど、建物を冷やす技術も大事になっています。それでは英語で聞いてみましょう。"
+ ],
+ "vocab": [
+  {
+   "word": "track",
+   "ja": "（動きを）追う、追跡する",
+   "example": "You can track your box on this app."
+  },
+  {
+   "word": "schedule",
+   "ja": "予定、工程表",
+   "example": "The work is behind schedule."
+  },
+  {
+   "word": "demand",
+   "ja": "需要、求められること",
+   "example": "The demand for new houses is high."
+  },
+  {
+   "word": "cooling",
+   "ja": "冷やすこと、冷房",
+   "example": "Cooling is important in summer."
+  },
+  {
+   "word": "raise",
+   "ja": "（お金を）集める",
+   "example": "The company wants to raise money."
+  }
+ ],
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "Hello and Today's Topics",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Hello, everyone. Welcome to Easy English, Construction and AI News. I'm Emma."
+    ],
+    [
+     "Mike",
+     "And I'm Mike. It's Saturday, December 12th."
+    ],
+    [
+     "Emma",
+     "We have two stories today, Mike."
+    ],
+    [
+     "Mike",
+     "Great. What's the first one?"
+    ],
+    [
+     "Emma",
+     "The first story is about a new system for builders. It helps them make pipes and air ducts in a shop."
+    ],
+    [
+     "Mike",
+     "That sounds useful. And the second story?"
+    ],
+    [
+     "Emma",
+     "The second story is about money. A young company raised a lot of money to cool data centers."
+    ],
+    [
+     "Mike",
+     "Data centers are very hot, right? Let's start."
+    ]
+   ],
+   "start": 84.05
+  },
+  {
+   "id": "stratus",
+   "title": "Stratus: One System for Pipes and Ducts",
+   "refs": [
+    [
+     "Construction Dive（Stratusの発表）：Stratus、配管・設備工事の工場製作をまとめて管理する「FabOS」を発表（12/11、英語）",
+     "https://www.constructiondive.com/press-release/20261210-stratus-introduces-fabos-one-system-of-record-for-mep-and-industrial-fabri-1/"
+    ]
+   ],
+   "lines": [
+    [
+     "Emma",
+     "Our first story is about a software company called Stratus."
+    ],
+    [
+     "Mike",
+     "Stratus. What do they make?"
+    ],
+    [
+     "Emma",
+     "They make software for builders. This week, Stratus launched a new product. It is called FabOS."
+    ],
+    [
+     "Mike",
+     "FabOS. What does it do?"
+    ],
+    [
+     "Emma",
+     "First, some background. Every building has pipes, air ducts, and electric wires."
+    ],
+    [
+     "Mike",
+     "Yes. They are hidden in the walls and the ceiling."
+    ],
+    [
+     "Emma",
+     "Right. Many builders now make these parts in a shop first. Then they bring the parts to the site."
+    ],
+    [
+     "Mike",
+     "Why? Is it faster?"
+    ],
+    [
+     "Emma",
+     "Often, yes. A shop has good tools and a clean place to work. A building site is busy and crowded."
+    ],
+    [
+     "Mike",
+     "I see. So some work moves from the site to a shop."
+    ],
+    [
+     "Emma",
+     "Yes, exactly. But there is a problem. The design team, the shop team, and the site team often use different tools."
+    ],
+    [
+     "Mike",
+     "So they share information by email, by phone, and in spreadsheets."
+    ],
+    [
+     "Emma",
+     "Yes. That takes a lot of time. The company says many shops still type the same data by hand."
+    ],
+    [
+     "Mike",
+     "So FabOS wants to put everything in one place."
+    ],
+    [
+     "Emma",
+     "Yes. Stratus calls it one system of record."
+    ],
+    [
+     "Mike",
+     "That is a little like the Buildots story we did before."
+    ],
+    [
+     "Emma",
+     "Good point. Both stories are about one clear record for everyone."
+    ],
+    [
+     "Mike",
+     "How does FabOS work?"
+    ],
+    [
+     "Emma",
+     "It makes plans for the parts from the 3D design. The company says it works with popular design software."
+    ],
+    [
+     "Mike",
+     "And then?"
+    ],
+    [
+     "Emma",
+     "Then the team can track each part. They scan a QR code on the part. So everyone can see where it is."
+    ],
+    [
+     "Mike",
+     "So track means to follow the part from the shop to the site."
+    ],
+    [
+     "Emma",
+     "Right. There is also a phone app for workers on site. They can see the part in the 3D model. They can also order a missing part from the shop."
+    ],
+    [
+     "Mike",
+     "That is useful. What about companies that use an outside factory?"
+    ],
+    [
+     "Emma",
+     "The outside factory can join the system as a guest. So everyone works in the same place."
+    ],
+    [
+     "Mike",
+     "Why does this news matter, Emma?"
+    ],
+    [
+     "Emma",
+     "Stratus did a survey. It says half of the builders make at least forty percent of their work in a shop."
+    ],
+    [
+     "Mike",
+     "Half of them. That is a lot."
+    ],
+    [
+     "Emma",
+     "And the survey says the biggest problem in the shop is the schedule. It is hard to plan who makes what, and when."
+    ],
+    [
+     "Mike",
+     "So when a shop grows, the schedule gets hard. And a shared system can help."
+    ],
+    [
+     "Emma",
+     "Yes, exactly. That is the idea."
+    ],
+    [
+     "Mike",
+     "When can people use FabOS? And how much is it?"
+    ],
+    [
+     "Emma",
+     "We don't know. The company did not share a price or a start date."
+    ],
+    [
+     "Mike",
+     "So this is news from the company itself."
+    ],
+    [
+     "Emma",
+     "Yes. The company says it helps. We need to see real results from real shops."
+    ]
+   ],
+   "start": 128.57
+  },
+  {
+   "id": "karman",
+   "title": "Karman: Cooling for AI Data Centers",
+   "refs": [
+    [
+     "TechCrunch：ロケット技術に学んだヒートポンプの新興企業Karman、データセンターの冷却向けに3億2000万ドルを調達（12/11、英語）",
+     "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers"
+    ]
+   ],
+   "lines": [
+    [
+     "Emma",
+     "Now, our second story. It is about money for a young company."
+    ],
+    [
+     "Mike",
+     "A new company?"
+    ],
+    [
+     "Emma",
+     "Yes. It is called Karman Industries. This week, it raised about three hundred twenty million dollars."
+    ],
+    [
+     "Mike",
+     "Wow. That is a lot of money. Who gave it?"
+    ],
+    [
+     "Emma",
+     "Two investment firms led the round. Google and Microsoft also joined."
+    ],
+    [
+     "Mike",
+     "Big names. What does Karman make?"
+    ],
+    [
+     "Emma",
+     "It makes cooling machines for data centers."
+    ],
+    [
+     "Mike",
+     "Let's start with the basics. What is a data center?"
+    ],
+    [
+     "Emma",
+     "A data center is a big building full of computers. AI runs in these buildings."
+    ],
+    [
+     "Mike",
+     "And computers get hot."
+    ],
+    [
+     "Emma",
+     "Yes, very hot. AI chips use a lot of power, and power becomes heat. So a data center needs strong cooling."
+    ],
+    [
+     "Mike",
+     "Like a very big air conditioner."
+    ],
+    [
+     "Emma",
+     "Yes, exactly. Cooling is a big job for every data center."
+    ],
+    [
+     "Mike",
+     "How did Karman start?"
+    ],
+    [
+     "Emma",
+     "It started about two years ago. At first, it made heat pumps for factories. A heat pump moves heat from one place to another."
+    ],
+    [
+     "Mike",
+     "And now it makes machines for data centers."
+    ],
+    [
+     "Emma",
+     "Yes. It changed its plan. I think the reason is demand. Many companies want to build new data centers."
+    ],
+    [
+     "Mike",
+     "So the demand for cooling is growing."
+    ],
+    [
+     "Emma",
+     "That is right. Karman says many customers want its machines. But the article does not say if they signed a contract."
+    ],
+    [
+     "Mike",
+     "What is special about the machine?"
+    ],
+    [
+     "Emma",
+     "The company says one machine can replace five normal cooling machines."
+    ],
+    [
+     "Mike",
+     "Five! That is big."
+    ],
+    [
+     "Emma",
+     "It also says the machine uses less power and less space. And it does not use water."
+    ],
+    [
+     "Mike",
+     "That could matter in places that have little water."
+    ],
+    [
+     "Emma",
+     "Maybe. That is my guess. The company did not say that."
+    ],
+    [
+     "Mike",
+     "Where will Karman make the machines?"
+    ],
+    [
+     "Emma",
+     "It will build a factory near Los Angeles. The first machines are planned for summer 2027."
+    ],
+    [
+     "Mike",
+     "So not yet. Right now it is a plan."
+    ],
+    [
+     "Emma",
+     "Yes. And these numbers are the company's own claims. No one else has checked them yet."
+    ],
+    [
+     "Mike",
+     "Why does this story matter?"
+    ],
+    [
+     "Emma",
+     "AI needs more than chips. It needs buildings, power, and cooling too."
+    ],
+    [
+     "Mike",
+     "So a lot of money now goes to the building side of AI."
+    ],
+    [
+     "Emma",
+     "Yes, exactly. And that means more work for builders and for companies like Karman."
+    ]
+   ],
+   "start": 340.35
+  },
+  {
+   "id": "wrapup",
+   "title": "Today's Three Points",
+   "refs": [],
+   "lines": [
+    [
+     "Mike",
+     "OK, Emma. Let's look back at today's points."
+    ],
+    [
+     "Emma",
+     "Point one. Stratus made FabOS. It keeps the design, the shop, and the site in one system."
+    ],
+    [
+     "Mike",
+     "Point two. Builders can track each part, so the schedule becomes easier to manage."
+    ],
+    [
+     "Emma",
+     "Point three. Karman raised a lot of money to make cooling machines. The demand for AI data centers is growing."
+    ],
+    [
+     "Mike",
+     "Thank you, Emma. That's all for today."
+    ],
+    [
+     "Emma",
+     "Thank you for listening. Try listening one more time. See you tomorrow."
+    ]
+   ],
+   "start": 525.35
+  }
+ ],
+ "marks": {
+  "summary": 0.0,
+  "vocab": 41.04
+ },
+ "duration": 567.6
+}
