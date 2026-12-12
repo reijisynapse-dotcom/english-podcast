@@ -1,0 +1,535 @@
+{
+ "date": "2026-12-13",
+ "title": "Dec 13: AI and Doctors Help Each Other / Planning Work for AI Agents",
+ "pubdate": "Sun, 13 Dec 2026 04:28:58 +0900",
+ "summary_ja": [
+  "12月13日の英語ニュースです。今日の話題は2つです。",
+  "1つ目は、医師とAIが助け合う研究です。ロンドンの大学、ユニバーシティ・カレッジ・ロンドンが今週発表しました。脳の画像を11人の医師に読んでもらったところ、8人がAIの助けで正確になりました。AIも、医師の答えを参考にすると成績が上がりました。",
+  "2つ目は、ソフト開発のチームが仕事の管理に使うツール、リニアの新機能です。AIがコードを書けるようになると、何を作るかを決めることが、より大事になります。顧客の声を整理し、計画を文書に残し、出来上がりを確認する機能を発表しました。",
+  "人とAIがどう分担するかを考える2つの話です。それでは英語で聞いてみましょう。"
+ ],
+ "vocab": [
+  {
+   "word": "accurate",
+   "ja": "正確な",
+   "example": "The new map is very accurate."
+  },
+  {
+   "word": "confident",
+   "ja": "自信がある",
+   "example": "She is confident about her answer."
+  },
+  {
+   "word": "requirement",
+   "ja": "要件、必要な条件",
+   "example": "Speed is an important requirement for this app."
+  },
+  {
+   "word": "feedback",
+   "ja": "意見や感想、反応",
+   "example": "We got good feedback from our customers."
+  },
+  {
+   "word": "review",
+   "ja": "見直して確認する、確認",
+   "example": "Please review the plan before Friday."
+  }
+ ],
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "Hello and Today's Topics",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Hello, everyone. Welcome to Easy English, Construction and AI News. I'm Emma."
+    ],
+    [
+     "Mike",
+     "And I'm Mike. It's Sunday, December 13th."
+    ],
+    [
+     "Emma",
+     "We have two stories today, Mike."
+    ],
+    [
+     "Mike",
+     "Great. What's the first one?"
+    ],
+    [
+     "Emma",
+     "The first story is about a study with doctors and AI. They looked at pictures of the brain."
+    ],
+    [
+     "Mike",
+     "Doctors and AI working together. And the second story?"
+    ],
+    [
+     "Emma",
+     "The second story is about planning software. AI agents can write code now. So what should people do?"
+    ],
+    [
+     "Mike",
+     "Good question. I really want to know. Let's start."
+    ]
+   ],
+   "start": 96.91
+  },
+  {
+   "id": "doctors",
+   "title": "Doctors and AI Help Each Other",
+   "refs": [
+    [
+     "EurekAlert（UCLの発表）：AIと放射線科医は、互いに助け合うと最も力を発揮する（12/10、英語）",
+     "https://www.eurekalert.org/news-releases/1153977"
+    ],
+    [
+     "AuntMinnie：人とAIの協力で脳腫瘍の画像評価が向上（12/10、英語）",
+     "https://www.auntminnie.com/imaging-informatics/artificial-intelligence/article/16581087/humanai-collaboration-improves-brain-tumor-assessment"
+    ]
+   ],
+   "lines": [
+    [
+     "Emma",
+     "Our first story comes from University College London, in the UK."
+    ],
+    [
+     "Mike",
+     "What did they study?"
+    ],
+    [
+     "Emma",
+     "They asked a simple question. Can doctors and AI help each other?"
+    ],
+    [
+     "Mike",
+     "Each other? So it is not only AI helping doctors?"
+    ],
+    [
+     "Emma",
+     "Right. The help goes both ways."
+    ],
+    [
+     "Mike",
+     "OK. What kind of doctors joined the study?"
+    ],
+    [
+     "Emma",
+     "Doctors who read medical pictures. Eleven of them joined, from hospitals in London."
+    ],
+    [
+     "Mike",
+     "And what did they look at?"
+    ],
+    [
+     "Emma",
+     "They looked at pictures of brain tumors. A tumor is a part that grows in the body when it should not."
+    ],
+    [
+     "Mike",
+     "How did they get the pictures?"
+    ],
+    [
+     "Emma",
+     "With an MRI machine. It takes pictures of the inside of the body."
+    ],
+    [
+     "Mike",
+     "I see. And what was the task?"
+    ],
+    [
+     "Emma",
+     "First, some background. Doctors often give the patient a special liquid. It makes some tumors look bright."
+    ],
+    [
+     "Mike",
+     "So the liquid helps doctors see the problem."
+    ],
+    [
+     "Emma",
+     "Yes. But in this study, the doctors did not see those bright pictures. They only had pictures without the liquid."
+    ],
+    [
+     "Mike",
+     "So what did they have to do?"
+    ],
+    [
+     "Emma",
+     "They had to guess. Will this tumor look bright with the liquid, or not?"
+    ],
+    [
+     "Mike",
+     "That sounds hard. Why is it useful?"
+    ],
+    [
+     "Emma",
+     "If the answer is accurate, maybe some patients will not need the liquid in the future."
+    ],
+    [
+     "Mike",
+     "That would be nice for patients. Is that happening now?"
+    ],
+    [
+     "Emma",
+     "No, not yet. This was a study, not a new rule for hospitals."
+    ],
+    [
+     "Mike",
+     "OK. How did the AI help the doctors?"
+    ],
+    [
+     "Emma",
+     "The AI marked the picture and showed what it saw. Then the doctor made a choice."
+    ],
+    [
+     "Mike",
+     "And how did the doctors help the AI?"
+    ],
+    [
+     "Emma",
+     "The doctor gave an answer and said how sure they were. The AI used that information."
+    ],
+    [
+     "Mike",
+     "So what happened? Did the doctors get better?"
+    ],
+    [
+     "Emma",
+     "Yes. Eight of the eleven doctors became more accurate with AI support."
+    ],
+    [
+     "Mike",
+     "More accurate. So they were right more often."
+    ],
+    [
+     "Emma",
+     "Yes, exactly. They also worked faster. The time for each case fell by about a third."
+    ],
+    [
+     "Mike",
+     "Faster and more accurate. That's great. What about the AI?"
+    ],
+    [
+     "Emma",
+     "This is the interesting part. The AI alone got a higher score than the doctors alone."
+    ],
+    [
+     "Mike",
+     "Really? Then why do we need doctors?"
+    ],
+    [
+     "Emma",
+     "Because the AI became even better with the doctors' answers. That was the best score of all."
+    ],
+    [
+     "Mike",
+     "So a strong AI can still learn something from people."
+    ],
+    [
+     "Emma",
+     "Yes. And the AI alone had another problem. When it was wrong, it was still very confident."
+    ],
+    [
+     "Mike",
+     "Confident means very sure. So it was sure, but wrong. That's a little scary."
+    ],
+    [
+     "Emma",
+     "Right. With help from the doctors, it became more careful."
+    ],
+    [
+     "Mike",
+     "What about the doctors? Did their feelings change too?"
+    ],
+    [
+     "Emma",
+     "Yes. With AI support, they were more confident when they were right. They were less confident when they were wrong."
+    ],
+    [
+     "Mike",
+     "So both sides knew better when to trust an answer."
+    ],
+    [
+     "Emma",
+     "Yes, exactly. The lead researcher says knowing this is very important in medicine."
+    ],
+    [
+     "Mike",
+     "I think it is important in any job. But who makes the final decision?"
+    ],
+    [
+     "Emma",
+     "The researchers say human doctors will still make the final decision."
+    ],
+    [
+     "Mike",
+     "Good. What do we not know yet?"
+    ],
+    [
+     "Emma",
+     "We don't know how well this works in daily hospital work. We need more news about that."
+    ]
+   ],
+   "start": 143.45
+  },
+  {
+   "id": "linear",
+   "title": "Linear: Planning Work for AI Agents",
+   "refs": [
+    [
+     "SD Times：Linear、顧客の声からコードの確認までをつなぐAIエージェント向け基盤を発表（12/10、英語）",
+     "https://sdtimes.com/ai-agents/linear-unveils-ai-agent-platform-linking-customer-feedback-to-code-review"
+    ],
+    [
+     "OpenTools：Linearの新機能の提供状況と料金（12/10、英語）",
+     "https://opentools.ai/news/linear-ai-workbench-review-agent-pricing-beta-guide"
+    ]
+   ],
+   "lines": [
+    [
+     "Emma",
+     "Now, our second story. It is about a company called Linear."
+    ],
+    [
+     "Mike",
+     "Linear. What does it make?"
+    ],
+    [
+     "Emma",
+     "It makes a tool for software teams. Teams use it to plan and track their tasks."
+    ],
+    [
+     "Mike",
+     "So it is a project management tool."
+    ],
+    [
+     "Emma",
+     "Yes. The company says more than fifty thousand organizations use it."
+    ],
+    [
+     "Mike",
+     "That's a lot. What is the news?"
+    ],
+    [
+     "Emma",
+     "This week, Linear showed many new features for AI agents."
+    ],
+    [
+     "Mike",
+     "AI agents again. They do tasks step by step, right?"
+    ],
+    [
+     "Emma",
+     "Yes. And now many agents can write code. Code is a set of orders for a computer."
+    ],
+    [
+     "Mike",
+     "So are the new features only about writing code?"
+    ],
+    [
+     "Emma",
+     "No. The head of Linear says writing code is becoming the easy part."
+    ],
+    [
+     "Mike",
+     "The easy part! Then what is the hard part?"
+    ],
+    [
+     "Emma",
+     "Deciding what to build. Teams also need to explain it well and check the result."
+    ],
+    [
+     "Mike",
+     "So people need clear requirements."
+    ],
+    [
+     "Emma",
+     "Yes, exactly. A requirement is something that a product must do."
+    ],
+    [
+     "Mike",
+     "For example, users must be able to change their password."
+    ],
+    [
+     "Emma",
+     "Good example. If a requirement is not clear, an agent may build the wrong thing very fast."
+    ],
+    [
+     "Mike",
+     "That is a real concern. So how does Linear help?"
+    ],
+    [
+     "Emma",
+     "First, there is a feature for customer feedback. It is called Signals."
+    ],
+    [
+     "Mike",
+     "Feedback means what customers say about a product."
+    ],
+    [
+     "Emma",
+     "Right. Feedback comes from many places. Signals brings it together and groups it by problem."
+    ],
+    [
+     "Mike",
+     "So if many customers have the same problem, the team can see it."
+    ],
+    [
+     "Emma",
+     "Yes. And the team can still read what each customer said."
+    ],
+    [
+     "Mike",
+     "What comes next?"
+    ],
+    [
+     "Emma",
+     "Next is Documents. Teams write their plans and decisions there, next to the project."
+    ],
+    [
+     "Mike",
+     "So the plan and the tasks are in one place."
+    ],
+    [
+     "Emma",
+     "Yes. And AI agents can write a first draft and update it."
+    ],
+    [
+     "Mike",
+     "That is also a good record of the team's decisions."
+    ],
+    [
+     "Emma",
+     "There is also Workbench. A person can start from a task and work with an agent there."
+    ],
+    [
+     "Mike",
+     "Does the agent know the background?"
+    ],
+    [
+     "Emma",
+     "Yes. The related plans and talks come with the task."
+    ],
+    [
+     "Mike",
+     "That is like the way we onboard a new worker."
+    ],
+    [
+     "Emma",
+     "Good memory. We talked about that idea on Thursday."
+    ],
+    [
+     "Mike",
+     "And after the agent writes the code, what happens?"
+    ],
+    [
+     "Emma",
+     "There is a Review Agent. It checks the changes to the code."
+    ],
+    [
+     "Mike",
+     "To review means to look at work again and check it."
+    ],
+    [
+     "Emma",
+     "Yes. It can warn the team if a change goes against an old decision."
+    ],
+    [
+     "Mike",
+     "Oh, that is useful. People often forget old decisions."
+    ],
+    [
+     "Emma",
+     "It can also warn if a change touches the same work as another project."
+    ],
+    [
+     "Mike",
+     "Can people use all of this now?"
+    ],
+    [
+     "Emma",
+     "Not all of it. Documents is ready now. Workbench and the Review Agent are still test versions."
+    ],
+    [
+     "Mike",
+     "And Signals?"
+    ],
+    [
+     "Emma",
+     "For Signals, you need to join a waiting list."
+    ],
+    [
+     "Mike",
+     "How much does an AI review cost?"
+    ],
+    [
+     "Emma",
+     "A tech news site says one basic review costs about one dollar."
+    ],
+    [
+     "Mike",
+     "Why does this story matter, Emma?"
+    ],
+    [
+     "Emma",
+     "I think the work of a software team is changing. Maybe people will spend less time typing and more time thinking."
+    ],
+    [
+     "Mike",
+     "So in other words, people decide what to build. Then agents help build it."
+    ],
+    [
+     "Emma",
+     "Yes. And people still need to check the result."
+    ],
+    [
+     "Mike",
+     "Writing a good requirement may become a very important skill."
+    ],
+    [
+     "Emma",
+     "I think so. But we don't know yet how well these tools work in real teams."
+    ]
+   ],
+   "start": 399.17
+  },
+  {
+   "id": "wrapup",
+   "title": "Today's Three Points",
+   "refs": [],
+   "lines": [
+    [
+     "Mike",
+     "OK, Emma. Let's look back at today's points."
+    ],
+    [
+     "Emma",
+     "Point one. In a study, most of the doctors became more accurate with AI support."
+    ],
+    [
+     "Mike",
+     "Point two. The AI also got better with the doctors' answers. They helped each other."
+    ],
+    [
+     "Emma",
+     "Point three. Linear says code is becoming the easy part. Clear requirements and careful review matter more."
+    ],
+    [
+     "Mike",
+     "So people and AI both have a job to do. Thank you, Emma. That's all for today."
+    ],
+    [
+     "Emma",
+     "Thank you for listening. Try listening one more time. See you tomorrow."
+    ]
+   ],
+   "start": 670.82
+  }
+ ],
+ "marks": {
+  "summary": 0.0,
+  "vocab": 52.15
+ },
+ "duration": 716.4
+}
