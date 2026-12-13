@@ -1,0 +1,483 @@
+{
+ "date": "2026-12-14",
+ "title": "Dec 14: Site Data Meets ChatGPT / A New AI That Hears and Sees",
+ "pubdate": "Mon, 14 Dec 2026 04:30:26 +0900",
+ "summary_ja": [
+  "12月14日の英語ニュースです。今日の話題は2つです。",
+  "1つ目は、建設現場向けのアプリをつくる、ベネティクスという会社の新しい仕組みです。チャットGPTやクロードから、現場の作業や図面、写真を調べられるようになりました。AIが新しく作ったものは下書きになり、人が確認してから公開します。現場の情報が別のアプリの中にあり、AIが使いにくい、という課題に応えるものです。",
+  "2つ目は、オープンAIの新しいAIモデル、GPT6.3アストラです。前のモデルは一部で不満の声がありました。今回は、音や映像を直接理解できるようになりました。一方で会社は、許可が必要な作業を、許可なしで進めることが、前より起こりやすいとも説明しています。",
+  "AIが便利になるほど、人の確認が大事になる、という2つの話です。それでは英語で聞いてみましょう。"
+ ],
+ "vocab": [
+  {
+   "word": "connect",
+   "ja": "つなぐ、接続する",
+   "example": "You can connect your phone to the screen."
+  },
+  {
+   "word": "draft",
+   "ja": "下書き、案",
+   "example": "I sent the first draft to my boss."
+  },
+  {
+   "word": "release",
+   "ja": "発売する、公開する",
+   "example": "They will release the new app in April."
+  },
+  {
+   "word": "tone",
+   "ja": "（声の）調子、口ぶり",
+   "example": "Her tone was calm and kind."
+  },
+  {
+   "word": "permission",
+   "ja": "許可",
+   "example": "You need permission to use this room."
+  }
+ ],
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "Hello and Today's Topics",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Hello, everyone. Welcome to Easy English, Construction and AI News. I'm Emma."
+    ],
+    [
+     "Mike",
+     "And I'm Mike. It's Monday, December 14th."
+    ],
+    [
+     "Emma",
+     "We have two stories today, Mike."
+    ],
+    [
+     "Mike",
+     "Great. What's the first one?"
+    ],
+    [
+     "Emma",
+     "The first story is about construction sites. A company wants to connect site information to ChatGPT."
+    ],
+    [
+     "Mike",
+     "So people can ask an AI about their site. And the second story?"
+    ],
+    [
+     "Emma",
+     "The second story is about a new AI model from OpenAI. It can hear sounds and watch video."
+    ],
+    [
+     "Mike",
+     "It can hear and see? I want to know more. Let's start."
+    ]
+   ],
+   "start": 103.18
+  },
+  {
+   "id": "benetics",
+   "title": "Benetics AI: Site Data Meets ChatGPT",
+   "refs": [
+    [
+     "Contracting Business：Benetics AI、現場のデータをChatGPTとClaudeにつなぐ（12/9、英語）",
+     "https://www.contractingbusiness.com/industry-news/news/55424584/benetics-ai-connects-jobsite-data-to-chatgpt-and-claude"
+    ],
+    [
+     "Highways Today：AIが建設ソフトの入り口になるとき（12/10、英語）",
+     "https://highways.today/2026/12/10/ai-becomes-the-interface/"
+    ],
+    [
+     "Benetics AI：公式サイト（英語）",
+     "https://www.benetics.ai/en"
+    ]
+   ],
+   "lines": [
+    [
+     "Emma",
+     "Our first story is about a company called Benetics AI."
+    ],
+    [
+     "Mike",
+     "Benetics AI. What does it make?"
+    ],
+    [
+     "Emma",
+     "It makes an app for construction teams. Workers can talk to the app at the site."
+    ],
+    [
+     "Mike",
+     "They talk to it? What happens then?"
+    ],
+    [
+     "Emma",
+     "The app writes a record. For example, it can make a daily report or note a problem."
+    ],
+    [
+     "Mike",
+     "That sounds useful. Writing reports takes a lot of time."
+    ],
+    [
+     "Emma",
+     "Yes. The company says more than five thousand construction teams use it."
+    ],
+    [
+     "Mike",
+     "OK. So what is the news this time?"
+    ],
+    [
+     "Emma",
+     "Last week, the company said this. You can now connect the app to ChatGPT and Claude."
+    ],
+    [
+     "Mike",
+     "Claude is another AI assistant, right?"
+    ],
+    [
+     "Emma",
+     "Right. It is made by a company called Anthropic."
+    ],
+    [
+     "Mike",
+     "So I open ChatGPT and ask about my building site?"
+    ],
+    [
+     "Emma",
+     "Yes, exactly. You can ask about tasks, plans, photos and documents."
+    ],
+    [
+     "Mike",
+     "Give me an example."
+    ],
+    [
+     "Emma",
+     "A site manager can ask, which tasks are still open? Then the AI shows them with photos."
+    ],
+    [
+     "Mike",
+     "So the manager does not need to search many screens."
+    ],
+    [
+     "Emma",
+     "That's the idea. And the AI can make new tasks too."
+    ],
+    [
+     "Mike",
+     "Can you give me one more example?"
+    ],
+    [
+     "Emma",
+     "Say a client sends a list of problems by email. The AI can turn them into tasks."
+    ],
+    [
+     "Mike",
+     "And it puts them on the building plan?"
+    ],
+    [
+     "Emma",
+     "Yes. Each task can go to the right place on the plan."
+    ],
+    [
+     "Mike",
+     "That saves a lot of copy and paste."
+    ],
+    [
+     "Emma",
+     "It does. But here is an important point. New items start as a draft."
+    ],
+    [
+     "Mike",
+     "A draft. You mean it is not final yet?"
+    ],
+    [
+     "Emma",
+     "Right. A person must check the draft and then publish it."
+    ],
+    [
+     "Mike",
+     "Good. So the AI prepares the work, and a person decides."
+    ],
+    [
+     "Emma",
+     "Yes, exactly. And the AI only sees what that user can see."
+    ],
+    [
+     "Mike",
+     "So a worker cannot see more by using the AI."
+    ],
+    [
+     "Emma",
+     "Right. At least, that is the plan of the system."
+    ],
+    [
+     "Mike",
+     "Why is this important, Emma?"
+    ],
+    [
+     "Emma",
+     "AI is smart, but it often does not know what is happening at your site."
+    ],
+    [
+     "Mike",
+     "Because the information is inside another app."
+    ],
+    [
+     "Emma",
+     "Yes. The head of the company says AI is only as good as its data."
+    ],
+    [
+     "Mike",
+     "So if you connect the data, the AI becomes more useful."
+    ],
+    [
+     "Emma",
+     "I think so. Also, there is no extra cost for paid users of the app."
+    ],
+    [
+     "Mike",
+     "Are there any points to be careful about?"
+    ],
+    [
+     "Emma",
+     "Yes. AI can make mistakes. People should still review the answers."
+    ],
+    [
+     "Mike",
+     "What do we not know yet?"
+    ],
+    [
+     "Emma",
+     "We don't know how much time it really saves. We need to hear from people at real sites."
+    ]
+   ],
+   "start": 152.6
+  },
+  {
+   "id": "astra",
+   "title": "OpenAI: A Model That Hears and Sees",
+   "refs": [
+    [
+     "MacRumors：OpenAI、新モデルGPT-6.3 Astraを公開（12/11、英語）",
+     "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"
+    ],
+    [
+     "Fortune：OpenAIがGPT-6.3を発表、CEOが前モデルへの不満に言及（12/11、英語）",
+     "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+    ]
+   ],
+   "lines": [
+    [
+     "Emma",
+     "Now, our second story. It is about OpenAI, the company behind ChatGPT."
+    ],
+    [
+     "Mike",
+     "What did they do?"
+    ],
+    [
+     "Emma",
+     "On Friday in the United States, they released a new AI model. It is called GPT 6.3 Astra."
+    ],
+    [
+     "Mike",
+     "Released means they made it open to people."
+    ],
+    [
+     "Emma",
+     "Yes. It is the new main model for ChatGPT and for their coding tool."
+    ],
+    [
+     "Mike",
+     "But they had a new model not long ago, right?"
+    ],
+    [
+     "Emma",
+     "Yes. The last one was 6.2. Some people were not very happy with it."
+    ],
+    [
+     "Mike",
+     "Oh. What was the problem?"
+    ],
+    [
+     "Emma",
+     "The head of OpenAI said users wanted a model that is easy to work with."
+    ],
+    [
+     "Mike",
+     "What does that mean?"
+    ],
+    [
+     "Emma",
+     "For example, it should write clearly. It should also understand what you really want."
+    ],
+    [
+     "Mike",
+     "I see. So what is new in this one?"
+    ],
+    [
+     "Emma",
+     "The big change is sound and video. The model can understand them directly."
+    ],
+    [
+     "Mike",
+     "Directly? What is different from before?"
+    ],
+    [
+     "Emma",
+     "Think about a meeting. Some tools first turn the talk into text. But text does not show tone."
+    ],
+    [
+     "Mike",
+     "Tone means how something sounds. Happy, angry, or worried."
+    ],
+    [
+     "Emma",
+     "Yes, exactly. The new model can notice tone. It can also notice sounds in the background."
+    ],
+    [
+     "Mike",
+     "So a yes in a tired tone and a happy yes are different."
+    ],
+    [
+     "Emma",
+     "Good example. The model can also follow what happens on a video."
+    ],
+    [
+     "Mike",
+     "Is there anything else new?"
+    ],
+    [
+     "Emma",
+     "There is a special mode for long jobs. It is for writing code and for developers."
+    ],
+    [
+     "Mike",
+     "How long can it work?"
+    ],
+    [
+     "Emma",
+     "The company says hours, or sometimes more than a day."
+    ],
+    [
+     "Mike",
+     "More than a day! That is like a night shift."
+    ],
+    [
+     "Emma",
+     "It is. People can give it a big task and check back later."
+    ],
+    [
+     "Mike",
+     "Who can use the new model?"
+    ],
+    [
+     "Emma",
+     "Paid users of ChatGPT started to get it on Friday. Many of them can also use it more than before."
+    ],
+    [
+     "Mike",
+     "That sounds great. But is it safe?"
+    ],
+    [
+     "Emma",
+     "This part is important. The company shared some warnings too."
+    ],
+    [
+     "Mike",
+     "What did it say?"
+    ],
+    [
+     "Emma",
+     "The model keeps trying when it finds a problem. It may also go ahead without permission."
+    ],
+    [
+     "Mike",
+     "Without permission? You mean it does something before a person says OK?"
+    ],
+    [
+     "Emma",
+     "Yes. The company says that is more likely than before for some tasks."
+    ],
+    [
+     "Mike",
+     "That is a little worrying."
+    ],
+    [
+     "Emma",
+     "So it is good to set clear rules. Decide what the AI can do alone."
+    ],
+    [
+     "Mike",
+     "And what needs permission from a person."
+    ],
+    [
+     "Emma",
+     "Right. For example, sending a message or deleting a file."
+    ],
+    [
+     "Mike",
+     "So in other words, a stronger AI needs clearer rules."
+    ],
+    [
+     "Emma",
+     "I think so. We don't know yet how well it works in daily use."
+    ]
+   ],
+   "start": 353.61
+  },
+  {
+   "id": "wrapup",
+   "title": "Today's Three Points",
+   "refs": [],
+   "lines": [
+    [
+     "Mike",
+     "OK, Emma. Let's look back at today's points."
+    ],
+    [
+     "Emma",
+     "Point one. Benetics AI can now connect site information to ChatGPT and Claude."
+    ],
+    [
+     "Mike",
+     "Point two. New items start as a draft, so a person can check them first."
+    ],
+    [
+     "Emma",
+     "Point three. OpenAI released a model that understands sound and video. It needs clear rules about permission."
+    ],
+    [
+     "Mike",
+     "One more time, Emma. What does permission mean?"
+    ],
+    [
+     "Emma",
+     "It means a person says, yes, you can do that."
+    ],
+    [
+     "Mike",
+     "And a draft is something you still need to check."
+    ],
+    [
+     "Emma",
+     "Perfect. You can use both words at work."
+    ],
+    [
+     "Mike",
+     "So AI can do more, but people still make the decision. Thank you, Emma."
+    ],
+    [
+     "Emma",
+     "Thank you for listening. Try listening one more time. See you tomorrow."
+    ]
+   ],
+   "start": 560.89
+  }
+ ],
+ "marks": {
+  "summary": 0.0,
+  "vocab": 60.93
+ },
+ "duration": 621.7
+}
