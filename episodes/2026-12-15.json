@@ -1,0 +1,531 @@
+{
+ "date": "2026-12-15",
+ "title": "Dec 15: AI Agents and Your Rules / Is AI Fairer than a Boss?",
+ "pubdate": "Tue, 15 Dec 2026 04:29:06 +0900",
+ "summary_ja": [
+  "12月15日の英語ニュースです。今日の話題は2つです。",
+  "1つ目は、プログラムを書くAIが、作業のルールをどれくらい守るかを調べた研究です。指示を書いておけば安心、とは言えるのでしょうか。マイクロソフトや大学などの研究者が実験しました。守れたルールは、平均で半分ほどか、それ以下でした。テストに合格しても、手順を守ったとは限りません。",
+  "2つ目は、上司とAIについての調査です。仕事向けのAIを作る、グリーンという会社の研究グループが行いました。アメリカなど3つの国で聞いたところ、働く人の4割以上が、AIは人間の上司より公平だと答えました。部下の多い上司のもとでは、その割合は約半分でした。AIに任せる仕事と、人が担う仕事の分け方も考えます。",
+  "それでは英語で聞いてみましょう。"
+ ],
+ "vocab": [
+  {
+   "word": "instruction",
+   "ja": "指示",
+   "example": "Please read the instructions first."
+  },
+  {
+   "word": "ignore",
+   "ja": "無視する",
+   "example": "Do not ignore the safety rules."
+  },
+  {
+   "word": "automatic",
+   "ja": "自動の",
+   "example": "This door is automatic."
+  },
+  {
+   "word": "fair",
+   "ja": "公平な",
+   "example": "A good leader is fair to everyone."
+  },
+  {
+   "word": "judgment",
+   "ja": "判断、判断力",
+   "example": "We need human judgment for this."
+  }
+ ],
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "Hello and Today's Topics",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Hello, everyone. Welcome to Easy English, Construction and AI News. I'm Emma."
+    ],
+    [
+     "Mike",
+     "And I'm Mike. It's Tuesday, December 15th."
+    ],
+    [
+     "Emma",
+     "We have two stories today."
+    ],
+    [
+     "Mike",
+     "OK. What is the first one?"
+    ],
+    [
+     "Emma",
+     "It is about AI agents that write computer programs. A new study asks a simple question. Do they follow our instructions?"
+    ],
+    [
+     "Mike",
+     "I hope they do. And the second story?"
+    ],
+    [
+     "Emma",
+     "The second one is about managers. Some workers say AI is fairer than their boss."
+    ],
+    [
+     "Mike",
+     "Oh, that is a surprise. I want to hear both."
+    ],
+    [
+     "Emma",
+     "Great. Let's start with the AI agents."
+    ]
+   ],
+   "start": 95.18
+  },
+  {
+   "id": "agent-rules",
+   "title": "Do AI Agents Follow the Rules?",
+   "refs": [
+    [
+     "arXiv：コーディングAIは作業ルールを守るか（研究論文・査読前、12/8投稿、英語）",
+     "https://arxiv.org/abs/2612.12229"
+    ],
+    [
+     "Dataconomy：コーディングAIが守る作業ルールは約半分という研究（12/14、英語）",
+     "https://dataconomy.com/2026/12/14/study-ai-coding-agents-follow-only-half-of-process-rules/"
+    ]
+   ],
+   "lines": [
+    [
+     "Emma",
+     "Our first story is about AI coding agents."
+    ],
+    [
+     "Mike",
+     "Coding agents. What are they, again?"
+    ],
+    [
+     "Emma",
+     "They are AI tools that write and fix computer programs. You give them a task. Then they work step by step."
+    ],
+    [
+     "Mike",
+     "So they are like a new member of a software team."
+    ],
+    [
+     "Emma",
+     "In a way, yes. And teams often give them written instructions."
+    ],
+    [
+     "Mike",
+     "What kind of instructions?"
+    ],
+    [
+     "Emma",
+     "For example, first find the problem. Then fix it. Then check it again."
+    ],
+    [
+     "Mike",
+     "That sounds like a normal way of working."
+    ],
+    [
+     "Emma",
+     "Right. Here is another example. If a test fails, fix the program, not the test."
+    ],
+    [
+     "Mike",
+     "That is a good rule. Changing the test is like cheating."
+    ],
+    [
+     "Emma",
+     "Yes. These rules are about how to do the work, not only the result."
+    ],
+    [
+     "Mike",
+     "I see. So it is a requirement for the process."
+    ],
+    [
+     "Emma",
+     "Exactly. The study calls them process requirements."
+    ],
+    [
+     "Mike",
+     "Who did this study?"
+    ],
+    [
+     "Emma",
+     "People from Microsoft, GitHub, and some universities."
+    ],
+    [
+     "Mike",
+     "And what did they do?"
+    ],
+    [
+     "Emma",
+     "They gave AI agents one hundred programming tasks. Then they checked if the agents followed the rules."
+    ],
+    [
+     "Mike",
+     "Who did the checking?"
+    ],
+    [
+     "Emma",
+     "Another AI did most of it. People also checked some of its answers."
+    ],
+    [
+     "Mike",
+     "So, did the agents follow them?"
+    ],
+    [
+     "Emma",
+     "Not very well. On average, they followed only about half of the rules, or even less."
+    ],
+    [
+     "Mike",
+     "Only half? So the agent may ignore many of my rules?"
+    ],
+    [
+     "Emma",
+     "In this test, yes. Many rules were not followed."
+    ],
+    [
+     "Mike",
+     "But the program can still work, right?"
+    ],
+    [
+     "Emma",
+     "Maybe. And that is an important point. The study found no clear link between passing tests and following rules."
+    ],
+    [
+     "Mike",
+     "So, you mean, a program can pass the test, but the agent still ignored your instructions?"
+    ],
+    [
+     "Emma",
+     "Yes, exactly. A good result does not always mean a good process."
+    ],
+    [
+     "Mike",
+     "That is a little scary. If I only look at the result, I will not notice."
+    ],
+    [
+     "Emma",
+     "Right. We need to check the steps, too."
+    ],
+    [
+     "Mike",
+     "What happens if we remove a rule? Do the agents change?"
+    ],
+    [
+     "Emma",
+     "The researchers tried that. Without the rule, the agents did that step less often."
+    ],
+    [
+     "Mike",
+     "So writing rules does help."
+    ],
+    [
+     "Emma",
+     "It does help. But it is not enough. Sometimes they break a rule, even when it is written clearly."
+    ],
+    [
+     "Mike",
+     "Then what can teams do?"
+    ],
+    [
+     "Emma",
+     "The researchers have an idea. For very important rules, use an automatic check, not only words."
+    ],
+    [
+     "Mike",
+     "An automatic check. Can you give me an example?"
+    ],
+    [
+     "Emma",
+     "For example, the system runs a test after every change. The agent cannot skip it."
+    ],
+    [
+     "Mike",
+     "I see. Words are like a request. An automatic check is like a locked gate."
+    ],
+    [
+     "Emma",
+     "That is a nice picture. But please remember, the study did not test this idea."
+    ],
+    [
+     "Mike",
+     "OK. So it is a suggestion, not a proven answer."
+    ],
+    [
+     "Emma",
+     "Yes. There are other limits, too. They used four smaller and faster AI models."
+    ],
+    [
+     "Mike",
+     "Not the biggest ones?"
+    ],
+    [
+     "Emma",
+     "No. So stronger models may do better. We don't know yet. Also, this is a very new paper. Maybe other experts have not checked it yet."
+    ],
+    [
+     "Mike",
+     "Why is this study important now?"
+    ],
+    [
+     "Emma",
+     "I think many teams want to give long tasks to AI agents. But people cannot watch every step."
+    ],
+    [
+     "Mike",
+     "So the team needs to trust the process."
+    ],
+    [
+     "Emma",
+     "Yes. Writing a requirement is only the first step."
+    ],
+    [
+     "Mike",
+     "The next step is to check if people, or AI, really did it."
+    ],
+    [
+     "Emma",
+     "Exactly. Clear instructions and a clear check."
+    ]
+   ],
+   "start": 144.48
+  },
+  {
+   "id": "fair-boss",
+   "title": "Is AI Fairer than Your Boss?",
+   "refs": [
+    [
+     "Fortune：部下の多い上司のもとでは、AIの方が公平と感じる人が多い（12/14、英語）",
+     "https://fortune.com/2026/12/14/managers-ai-bosses-what-to-automate-augment-glean-work-ai"
+    ],
+    [
+     "Glean Work AI Institute：Work AI Index 2026（調査報告、英語）",
+     "https://www.glean.com/work-ai-institute/reports/work-ai-index"
+    ]
+   ],
+   "lines": [
+    [
+     "Emma",
+     "Now, our second story. It is about workers, managers, and AI."
+    ],
+    [
+     "Mike",
+     "You said some workers think AI is fairer than their boss. Is that true?"
+    ],
+    [
+     "Emma",
+     "That is what a survey says. Fortune magazine wrote about it on Monday."
+    ],
+    [
+     "Mike",
+     "Who did the survey?"
+    ],
+    [
+     "Emma",
+     "A research group at a company called Glean. Glean sells AI tools for work."
+    ],
+    [
+     "Mike",
+     "So we should remember that. The company has a business interest in AI."
+    ],
+    [
+     "Emma",
+     "That is a good point. The group asked thousands of office workers in the United States, Britain, and Australia."
+    ],
+    [
+     "Mike",
+     "When did they ask?"
+    ],
+    [
+     "Emma",
+     "About one year ago."
+    ],
+    [
+     "Mike",
+     "And what did the workers say?"
+    ],
+    [
+     "Emma",
+     "More than forty percent said AI is fairer than their human manager."
+    ],
+    [
+     "Mike",
+     "More than forty percent. That is a lot of people."
+    ],
+    [
+     "Emma",
+     "And there is more. Some managers had ten or more people on their team. For their workers, it was about half."
+    ],
+    [
+     "Mike",
+     "So, you mean, when a manager has a big team, more people choose AI?"
+    ],
+    [
+     "Emma",
+     "Yes, exactly."
+    ],
+    [
+     "Mike",
+     "Why does that happen?"
+    ],
+    [
+     "Emma",
+     "The researchers think busy managers often take short cuts. Maybe they do not have time to look at each person well."
+    ],
+    [
+     "Mike",
+     "That makes sense. Ten people need a lot of time and care."
+    ],
+    [
+     "Emma",
+     "But be careful. This is how workers feel. It does not prove that AI is really fair."
+    ],
+    [
+     "Mike",
+     "Good point. AI can make mistakes, too."
+    ],
+    [
+     "Emma",
+     "Yes. So what should companies do? Rebecca Hinds leads the research group. She says they should look at daily work, task by task."
+    ],
+    [
+     "Mike",
+     "Why task by task?"
+    ],
+    [
+     "Emma",
+     "Because the job on paper and the real work are often different."
+    ],
+    [
+     "Mike",
+     "I see. And then what?"
+    ],
+    [
+     "Emma",
+     "Put each task into one of three groups. First, tasks that AI can do. Second, tasks that people do with help from AI. Third, tasks that people should keep."
+    ],
+    [
+     "Mike",
+     "Can you give me an example for the first group?"
+    ],
+    [
+     "Emma",
+     "Maybe collecting information from many places. AI is good at that kind of work."
+    ],
+    [
+     "Mike",
+     "And the third group?"
+    ],
+    [
+     "Emma",
+     "Work that needs human judgment and care. I think talking with a worried team member is one example."
+    ],
+    [
+     "Mike",
+     "I agree. A machine should not do that alone."
+    ],
+    [
+     "Emma",
+     "Hinds also says companies should ask workers. Which tasks do they want to keep?"
+    ],
+    [
+     "Mike",
+     "That is important. People often like some parts of their job."
+    ],
+    [
+     "Emma",
+     "Yes. In the survey, many workers said AI already does some work they wanted to keep."
+    ],
+    [
+     "Mike",
+     "So faster does not always mean better."
+    ],
+    [
+     "Emma",
+     "Right. And Hinds says an AI boss may not work well in places like hospitals and schools."
+    ],
+    [
+     "Mike",
+     "Because care and learning are very important there."
+    ],
+    [
+     "Emma",
+     "Yes. Hinds also says great managers become more important now."
+    ],
+    [
+     "Mike",
+     "More important? But AI can do some of their work."
+    ],
+    [
+     "Emma",
+     "It can. But jobs are changing fast, and people need help with that change."
+    ],
+    [
+     "Mike",
+     "So a good manager uses AI for some tasks, and saves time for people."
+    ],
+    [
+     "Emma",
+     "Yes. Time to listen, and time to make fair choices."
+    ],
+    [
+     "Mike",
+     "I like that. AI helps with information. People keep the judgment."
+    ],
+    [
+     "Emma",
+     "That is a simple way to say it. But we will see what companies really do."
+    ]
+   ],
+   "start": 420.01
+  },
+  {
+   "id": "wrapup",
+   "title": "Today's Three Points",
+   "refs": [],
+   "lines": [
+    [
+     "Mike",
+     "OK, Emma. Let's look back at today's three points."
+    ],
+    [
+     "Emma",
+     "Point one. In a new study, AI agents followed only about half of their rules, or even less."
+    ],
+    [
+     "Mike",
+     "Point two. Written instructions are not enough. We need to check the work, maybe with an automatic check."
+    ],
+    [
+     "Emma",
+     "Point three. In a survey, many workers said AI is fairer than their manager."
+    ],
+    [
+     "Mike",
+     "But human judgment and care are still very important."
+    ],
+    [
+     "Emma",
+     "Yes, they are. Thank you, Mike."
+    ],
+    [
+     "Mike",
+     "Thank you, everyone. Try listening one more time."
+    ],
+    [
+     "Emma",
+     "See you tomorrow."
+    ]
+   ],
+   "start": 674.54
+  }
+ ],
+ "marks": {
+  "summary": 0.0,
+  "vocab": 56.69
+ },
+ "duration": 721.0
+}
