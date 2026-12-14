@@ -12,7 +12,7 @@ from wordfreq import zipf_frequency
 ROOT = Path(__file__).resolve().parent.parent
 CFG = json.loads((ROOT / "tools/config.json").read_text())
 LV = CFG["level"]; SPEAKERS = set(CFG["english"]["speakers"])
-WPM = 140  # english.speed 0.75 でのおおよその毎分語数（間の時間を含む）
+WPM = 120  # english.speed 0.75 でのおおよその毎分語数（間の時間を含む）
 
 def sentences(text):
     return [s for s in re.split(r"(?<=[.!?])\s+", text.strip()) if s]
@@ -25,7 +25,9 @@ def main(path):
     for k in ["date", "title", "pubdate", "summary_ja", "vocab", "chapters"]:
         if k not in ep: errs.append(f"項目がありません: {k}")
     if errs: print("\n".join(errs)); sys.exit(1)
-    if not 3 <= len(ep["vocab"]) <= 6: errs.append(f"Key words は3〜6語にする（今は{len(ep['vocab'])}語）")
+    if len(ep["vocab"]) != LV["vocab_count"]: errs.append(f"Key words は{LV['vocab_count']}語にする（今は{len(ep['vocab'])}語）")
+    lo, hi = LV["summary_chars"]; n = sum(map(len, ep["summary_ja"]))
+    if not lo <= n <= hi: errs.append(f"日本語の要約は{lo}〜{hi}字にする（今は{n}字）")
     for v in ep["vocab"]:
         for k in ["word", "ja", "example"]:
             if not v.get(k): errs.append(f"Key words の {k} が空: {v}")
@@ -54,6 +56,8 @@ def main(path):
                 rare[lw] = rare.get(lw, 0) + 1
     avg = sum(lens) / max(len(lens), 1)
     print(f"英語の語数: {total}（約{total / WPM:.1f}分）  文の数: {len(sents)}  平均 {avg:.1f}語/文（目標 {LV['target_avg_words']}前後）")
+    lo, hi = LV["english_words"]
+    if not lo <= total <= hi: errs.append(f"英語は{lo}〜{hi}語にする（今は{total}語）")
     if avg > LV["target_avg_words"] + 2: errs.append(f"平均の文の長さが長い: {avg:.1f}語")
     for n, s in longs: print(f"  長い文（{n}語）: {s}")
     if len(longs) > max(2, len(sents) // 20): errs.append(f"上限 {LV['max_words_per_sentence']}語を超える文が多い: {len(longs)}文")
