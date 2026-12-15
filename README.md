@@ -1,4 +1,4 @@
-# Easy English: Construction & AI News
+# Easy English: AI News
 
 AIの公開ニュースを毎回1つ、やさしい英語（TOEIC 500点前後、CEFR A2〜B1）の約3分の対話で紹介する、個人向けの英語学習ポッドキャストです。台本はAIが作成し、合成音声で読み上げます。
 

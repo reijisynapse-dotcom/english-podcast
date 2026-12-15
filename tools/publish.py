@@ -142,8 +142,8 @@ def cover():
     from PIL import Image, ImageDraw, ImageFont
     im = Image.new("RGB", (3000, 3000), (24, 52, 92)); d = ImageDraw.Draw(im)
     bold = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-    for text, size, y, color in [("Easy English", 380, 1050, (255, 255, 255)),
-                                 ("Construction", 300, 1650, (255, 214, 120)), ("& AI News", 300, 2050, (255, 214, 120))]:
+    for text, size, y, color in [("Easy English", 380, 1250, (255, 255, 255)),
+                                 ("AI News", 420, 1750, (255, 214, 120))]:
         d.text((1500, y), text, font=ImageFont.truetype(bold, size), fill=color, anchor="mm")
     im.save(out, quality=88)
 
