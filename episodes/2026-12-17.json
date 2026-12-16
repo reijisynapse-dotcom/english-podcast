@@ -1,0 +1,164 @@
+{
+ "date": "2026-12-17",
+ "title": "Dec 17: Find a Home with Your Own Words",
+ "pubdate": "Thu, 17 Dec 2026 04:23:29 +0900",
+ "summary_ja": [
+  "12月17日の英語ニュースです。今日の話題は、住まい探しを手伝うAIです。",
+  "アメリカのリアルスカウト社が、ふだんの言葉で希望を伝える家探しの機能を、買い手向けに始めました。",
+  "使えるのは、対応する不動産担当者のお客さんなどに限られます。",
+  "それでは英語で聞いてみましょう。"
+ ],
+ "vocab": [
+  {
+   "word": "describe",
+   "ja": "言葉で説明する",
+   "example": "Can you describe your new room?"
+  },
+  {
+   "word": "match",
+   "ja": "条件に合う",
+   "example": "These shoes match my bag."
+  },
+  {
+   "word": "suggest",
+   "ja": "提案する",
+   "example": "Can you suggest a good lunch place?"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "Hello and Today's Topic",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Hello, everyone. Welcome to Easy English, AI News. I'm Emma."
+    ],
+    [
+     "Mike",
+     "And I'm Mike. It's Thursday, December 17th."
+    ],
+    [
+     "Emma",
+     "Today, we talk about AI that helps people look for a home."
+    ]
+   ],
+   "start": 47.23
+  },
+  {
+   "id": "realscout",
+   "title": "RealScout: AI Home Search for Buyers",
+   "refs": [
+    [
+     "Inman：RealScoutが買い手向けにAI物件検索を公開（英語）",
+     "https://www.inman.com/2026/12/16/realscout-ai-home-search/"
+    ]
+   ],
+   "lines": [
+    [
+     "Emma",
+     "An American company, RealScout, now offers its AI home search to buyers."
+    ],
+    [
+     "Mike",
+     "I usually choose a price and the number of rooms. What is different?"
+    ],
+    [
+     "Emma",
+     "You can describe the home you want in your own words."
+    ],
+    [
+     "Mike",
+     "Can you give me an example?"
+    ],
+    [
+     "Emma",
+     "You can say, I want a big backyard near my favorite coffee shop."
+    ],
+    [
+     "Mike",
+     "So, you mean I just write like I talk?"
+    ],
+    [
+     "Emma",
+     "Yes, exactly. You describe your home, and the AI searches for it."
+    ],
+    [
+     "Mike",
+     "What if no home has everything I want?"
+    ],
+    [
+     "Emma",
+     "The AI can show homes that match most of your wishes."
+    ],
+    [
+     "Mike",
+     "For example?"
+    ],
+    [
+     "Emma",
+     "You want four bedrooms, but it may show three bedrooms and one more useful room."
+    ],
+    [
+     "Mike",
+     "And if it finds only a few homes?"
+    ],
+    [
+     "Emma",
+     "It can suggest changes, like a wider price range."
+    ],
+    [
+     "Mike",
+     "That is useful. Can anyone use it?"
+    ],
+    [
+     "Emma",
+     "No. You need a real estate agent who uses RealScout."
+    ],
+    [
+     "Emma",
+     "Also, it works only in some areas."
+    ],
+    [
+     "Mike",
+     "So, the AI searches, but a person can still help you."
+    ],
+    [
+     "Emma",
+     "Yes, exactly. The company says its tool is very good, but we have not tested it."
+    ],
+    [
+     "Mike",
+     "Then I will still visit the home and check it myself."
+    ]
+   ],
+   "start": 64.82
+  },
+  {
+   "id": "wrapup",
+   "title": "Today's Point",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Today's point: describe a home in everyday words, and AI can suggest homes that match."
+    ],
+    [
+     "Mike",
+     "Thank you for listening. See you tomorrow."
+    ],
+    [
+     "Emma",
+     "Goodbye, everyone."
+    ]
+   ],
+   "start": 158.03
+  }
+ ],
+ "marks": {
+  "summary": 0.0,
+  "vocab": 22.7
+ },
+ "duration": 173.3
+}
