@@ -1,0 +1,172 @@
+{
+ "date": "2026-12-18",
+ "title": "Dec 18: Using AI Is Not Enough",
+ "pubdate": "Fri, 18 Dec 2026 04:22:31 +0900",
+ "summary_ja": [
+  "12月18日の英語ニュースです。今日の話題は、会社でのAIの活かし方です。",
+  "コンサルティング会社のベインが、大企業の経営幹部に調査しました。",
+  "AIは広く使われていますが、採用や人の育て方まで大きく変えた会社は、わずか9パーセントでした。",
+  "それでは英語で聞いてみましょう。"
+ ],
+ "vocab": [
+  {
+   "word": "hire",
+   "ja": "人を雇う、採用する",
+   "example": "We will hire two new people in April."
+  },
+  {
+   "word": "train",
+   "ja": "人を育てる、研修する",
+   "example": "She will train the new members."
+  },
+  {
+   "word": "value",
+   "ja": "価値、役に立つこと",
+   "example": "This book has great value for students."
+  }
+ ],
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "Hello and Today's Topic",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Hello, everyone. Welcome to Easy English, AI News. I'm Emma."
+    ],
+    [
+     "Mike",
+     "And I'm Mike. It's Friday, December 18th."
+    ],
+    [
+     "Emma",
+     "Today, we talk about how companies use AI at work."
+    ]
+   ],
+   "start": 51.14
+  },
+  {
+   "id": "bain",
+   "title": "Bain Survey: AI and the Way We Work",
+   "refs": [
+    [
+     "ベイン：AIと働き方に関する経営幹部調査の発表（英語）",
+     "https://www.bain.com/about/media-center/press-releases/2026/po-survey-on-ai-and-the-workforce"
+    ]
+   ],
+   "lines": [
+    [
+     "Emma",
+     "Bain, a consulting company, asked more than 600 leaders at large companies about AI."
+    ],
+    [
+     "Mike",
+     "What did they find?"
+    ],
+    [
+     "Emma",
+     "Most of these companies already use AI in many parts of their business."
+    ],
+    [
+     "Mike",
+     "So, AI is not new for them."
+    ],
+    [
+     "Emma",
+     "Right. But only 9 percent also made big changes to how they hire and train people."
+    ],
+    [
+     "Mike",
+     "So, you mean the tools are new, but the way they hire is old?"
+    ],
+    [
+     "Emma",
+     "Yes, exactly. Many changed work steps and jobs, but they did not go further."
+    ],
+    [
+     "Mike",
+     "Why does that matter?"
+    ],
+    [
+     "Emma",
+     "The companies with bigger changes say they get more value from AI."
+    ],
+    [
+     "Mike",
+     "So, more change may bring more value."
+    ],
+    [
+     "Emma",
+     "Maybe. The survey shows a link, but it does not prove the reason."
+    ],
+    [
+     "Mike",
+     "Why is it so important to train people now?"
+    ],
+    [
+     "Emma",
+     "AI can do some simple tasks. Young workers often learned their jobs from those tasks."
+    ],
+    [
+     "Mike",
+     "I see. If AI does the easy work, where do they practice?"
+    ],
+    [
+     "Emma",
+     "That is a big question. Bain says companies need new ways to train them."
+    ],
+    [
+     "Mike",
+     "Maybe a manager can check their work and talk about it with them."
+    ],
+    [
+     "Emma",
+     "Good idea. People also need to learn how to check AI's work."
+    ],
+    [
+     "Mike",
+     "Is there anything we should be careful about?"
+    ],
+    [
+     "Emma",
+     "Yes. These are answers from leaders, not a test of real results."
+    ],
+    [
+     "Mike",
+     "And the leaders are only from large companies."
+    ],
+    [
+     "Emma",
+     "Right. A small company may see something different."
+    ]
+   ],
+   "start": 67.77
+  },
+  {
+   "id": "wrapup",
+   "title": "Today's Point",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Today's point: using AI is not enough. Companies also need to train people in new ways."
+    ],
+    [
+     "Mike",
+     "I want to keep learning new skills, too. Thank you for listening."
+    ],
+    [
+     "Emma",
+     "Goodbye, everyone. See you tomorrow."
+    ]
+   ],
+   "start": 182.77
+  }
+ ],
+ "marks": {
+  "summary": 0.0,
+  "vocab": 23.42
+ },
+ "duration": 201.1
+}
