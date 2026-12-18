@@ -1,0 +1,188 @@
+{
+ "date": "2026-12-19",
+ "title": "Dec 19: Schools Can Choose Search Without AI",
+ "pubdate": "Sat, 19 Dec 2026 04:27:58 +0900",
+ "summary_ja": [
+  "12月19日の英語ニュースです。今日の話題は、学校でのAI検索です。",
+  "グーグルは、AIの答えが出ない検索を、学校や保護者が選べるようにすると発表しました。",
+  "米国の連邦取引委員会が、子どもにAIを初期設定でオンにしたことを問題にしていました。",
+  "それでは英語で聞いてみましょう。"
+ ],
+ "vocab": [
+  {
+   "word": "choose",
+   "ja": "選ぶ",
+   "example": "You can choose tea or coffee."
+  },
+  {
+   "word": "option",
+   "ja": "選べるもの、選択肢",
+   "example": "This phone has two color options."
+  },
+  {
+   "word": "default",
+   "ja": "初期設定、最初からの設定",
+   "example": "The default language is English."
+  }
+ ],
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "Hello and Today's Topic",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Hello, everyone. Welcome to Easy English, AI News. I'm Emma."
+    ],
+    [
+     "Mike",
+     "And I'm Mike. It's Saturday, December 19th."
+    ],
+    [
+     "Emma",
+     "Today, we talk about AI in school search."
+    ]
+   ],
+   "start": 50.81
+  },
+  {
+   "id": "google",
+   "title": "Google: Search Without AI for Schools",
+   "refs": [
+    [
+     "ステートライン：グーグルが学校にAI機能の停止を認める（英語）",
+     "https://stateline.org/2026/12/16/google-to-allow-schools-to-opt-out-of-its-ai-features-in-billion-dollar-ftc-settlement/"
+    ],
+    [
+     "ガブテック：学校でのAIをめぐる10億ドルの和解（英語）",
+     "https://www.govtech.com/education/k-12/google-to-pay-record-1b-settlement-over-ai-in-schools"
+    ],
+    [
+     "ABC13（AP通信）：学校がAIなしの検索を選べるように（英語）",
+     "https://abc13.com/story/google-says-will-let-schools-using-search-tool-opt-ai-following-1b-settlement/20169298/"
+    ]
+   ],
+   "lines": [
+    [
+     "Emma",
+     "Google made a big announcement this week about students and AI."
+    ],
+    [
+     "Mike",
+     "What happened?"
+    ],
+    [
+     "Emma",
+     "Google will let schools choose a search without AI answers."
+    ],
+    [
+     "Mike",
+     "So, schools will get a new option?"
+    ],
+    [
+     "Emma",
+     "Yes, exactly. Students can still search the web, but the AI parts are off."
+    ],
+    [
+     "Mike",
+     "Why is Google doing this?"
+    ],
+    [
+     "Emma",
+     "A US government office, the FTC, says Google turned on AI for children by default."
+    ],
+    [
+     "Mike",
+     "By default? So, AI was on from the start?"
+    ],
+    [
+     "Emma",
+     "Yes. The FTC says parents did not clearly say yes first."
+    ],
+    [
+     "Mike",
+     "What did Google agree to do?"
+    ],
+    [
+     "Emma",
+     "Google agreed to pay about one billion dollars. It is a record for this kind of case."
+    ],
+    [
+     "Mike",
+     "That is a lot. What can parents do?"
+    ],
+    [
+     "Emma",
+     "Parents can choose the same option for their child at home."
+    ],
+    [
+     "Mike",
+     "When will this start?"
+    ],
+    [
+     "Emma",
+     "Google says it will start in the coming months."
+    ],
+    [
+     "Mike",
+     "Does Google say AI is bad for school?"
+    ],
+    [
+     "Emma",
+     "No. Google says some AI tools can help students learn."
+    ],
+    [
+     "Mike",
+     "I see. So, Google wants to give more choice."
+    ],
+    [
+     "Emma",
+     "Maybe. But some things are not clear yet."
+    ],
+    [
+     "Mike",
+     "Like what?"
+    ],
+    [
+     "Emma",
+     "We do not know if the new search will have any AI inside."
+    ],
+    [
+     "Mike",
+     "And the exact start date is not clear."
+    ],
+    [
+     "Emma",
+     "Right. Please check Google's news for the latest."
+    ]
+   ],
+   "start": 66.89
+  },
+  {
+   "id": "wrapup",
+   "title": "Today's Point",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Here is today's point. Schools and parents will get a search option without AI."
+    ],
+    [
+     "Mike",
+     "Thank you for listening, everyone. See you next time."
+    ],
+    [
+     "Emma",
+     "Bye for now."
+    ]
+   ],
+   "start": 169.55
+  }
+ ],
+ "marks": {
+  "summary": 0.0,
+  "vocab": 24.68
+ },
+ "duration": 184.3
+}
