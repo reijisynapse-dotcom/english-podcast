@@ -1,0 +1,180 @@
+{
+ "date": "2026-12-20",
+ "title": "Dec 20: Google's Voice AI Listens While It Talks",
+ "pubdate": "Sun, 20 Dec 2026 04:28:25 +0900",
+ "summary_ja": [
+  "12月20日の英語ニュースです。今日の話題は、グーグルの新しい音声AIです。",
+  "グーグルは、聞きながら同時に話せる音声AIを発表しました。",
+  "相手の割り込みやあいづちにも、自然に対応できるとグーグルは説明しています。",
+  "それでは英語で聞いてみましょう。"
+ ],
+ "vocab": [
+  {
+   "word": "interrupt",
+   "ja": "話に割り込む",
+   "example": "Please do not interrupt me when I speak."
+  },
+  {
+   "word": "natural",
+   "ja": "自然な",
+   "example": "Her English sounds very natural."
+  },
+  {
+   "word": "voice",
+   "ja": "声、音声",
+   "example": "I like her soft voice."
+  }
+ ],
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "Hello and Today's Topic",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Hello, everyone. Welcome to Easy English, AI News. I'm Emma."
+    ],
+    [
+     "Mike",
+     "And I'm Mike. It's Sunday, December 20th."
+    ],
+    [
+     "Emma",
+     "Today, we talk about a new voice AI from Google."
+    ]
+   ],
+   "start": 46.17
+  },
+  {
+   "id": "duplex",
+   "title": "Google: A Voice AI That Listens While It Talks",
+   "refs": [
+    [
+     "グーグル公式ブログ：Gemini Live 1 と Gemini Live Duplex 1（英語）",
+     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    ],
+    [
+     "9to5Google：Gemini Live 1 の発表（英語）",
+     "https://9to5google.com/2026/12/16/gemini-live-duplex-1/"
+    ],
+    [
+     "eWeek：聞きながら話すグーグルのAI（英語）",
+     "https://www.eweek.com/news/google-gemini-live-duplex-1/"
+    ]
+   ],
+   "lines": [
+    [
+     "Emma",
+     "Google has a new voice AI. Its name is Gemini Live Duplex 1."
+    ],
+    [
+     "Mike",
+     "What is new about it?"
+    ],
+    [
+     "Emma",
+     "It can listen and talk at the same time."
+    ],
+    [
+     "Mike",
+     "At the same time? Many voice AI tools wait for me to finish."
+    ],
+    [
+     "Emma",
+     "Yes. Many tools take turns. You talk, and then the AI talks."
+    ],
+    [
+     "Mike",
+     "And if I interrupt, what happens?"
+    ],
+    [
+     "Emma",
+     "Then the AI may stop and lose the point. Google says the new one is more natural."
+    ],
+    [
+     "Mike",
+     "How is it more natural?"
+    ],
+    [
+     "Emma",
+     "It can say small words like mm-hmm while you talk. It can also stop when you interrupt."
+    ],
+    [
+     "Mike",
+     "So, you mean it talks like a real person?"
+    ],
+    [
+     "Emma",
+     "Yes, exactly. Google says the talk feels more like a real conversation."
+    ],
+    [
+     "Mike",
+     "Can it see things too?"
+    ],
+    [
+     "Emma",
+     "Yes. With your permission, it can watch your camera or screen while it talks."
+    ],
+    [
+     "Mike",
+     "Where can people try it?"
+    ],
+    [
+     "Emma",
+     "Developers can try it now in Google AI Studio. The Gemini app gets a related model, Gemini Live 1."
+    ],
+    [
+     "Mike",
+     "Is it good in other languages?"
+    ],
+    [
+     "Emma",
+     "This new voice AI works mainly in English."
+    ],
+    [
+     "Mike",
+     "Is it the best voice AI?"
+    ],
+    [
+     "Emma",
+     "Google says it is number one on an outside test. But this is Google's own news, so please remember that."
+    ],
+    [
+     "Mike",
+     "I see. What about safety?"
+    ],
+    [
+     "Emma",
+     "Google says it checked safety again. It also adds a hidden mark to the voice, so people can know it is AI."
+    ]
+   ],
+   "start": 62.63
+  },
+  {
+   "id": "wrapup",
+   "title": "Today's Point",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Here is today's point. Google's new voice AI can listen and talk at the same time, so it feels more natural."
+    ],
+    [
+     "Mike",
+     "Thank you for listening, everyone. See you next time."
+    ],
+    [
+     "Emma",
+     "Bye for now."
+    ]
+   ],
+   "start": 174.98
+  }
+ ],
+ "marks": {
+  "summary": 0.0,
+  "vocab": 20.96
+ },
+ "duration": 192.1
+}
