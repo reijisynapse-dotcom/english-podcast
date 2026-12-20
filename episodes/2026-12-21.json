@@ -1,0 +1,176 @@
+{
+ "date": "2026-12-21",
+ "title": "Dec 21: AI Watches Building Sites for Risk",
+ "pubdate": "Mon, 21 Dec 2026 04:20:50 +0900",
+ "summary_ja": [
+  "12月21日の英語ニュースです。今日の話題は、建設現場の安全を見守るAIです。",
+  "アブダビ市は、現場のセンサーのデータをAIで調べて危険を知らせる仕組みを、2027年の初めに始める予定です。",
+  "最後に判断するのは人です。",
+  "それでは英語で聞いてみましょう。"
+ ],
+ "vocab": [
+  {
+   "word": "risk",
+   "ja": "危険、おそれ",
+   "example": "Driving in snow has a big risk."
+  },
+  {
+   "word": "safety",
+   "ja": "安全",
+   "example": "Safety is the first rule at work."
+  },
+  {
+   "word": "alert",
+   "ja": "警告の知らせ",
+   "example": "I got an alert on my phone."
+  }
+ ],
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "Hello and Today's Topic",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Hello, everyone. Welcome to Easy English, AI News. I'm Emma."
+    ],
+    [
+     "Mike",
+     "And I'm Mike. It's Monday, December 21st."
+    ],
+    [
+     "Emma",
+     "Today, we talk about AI that watches building sites for danger."
+    ]
+   ],
+   "start": 46.9
+  },
+  {
+   "id": "vista",
+   "title": "Abu Dhabi's AI for Site Safety",
+   "refs": [
+    [
+     "ガルフニュース：アブダビ市、建設現場の危険をAIで見つける仕組みを2027年に開始（12/19、英語）",
+     "https://gulfnews.com/uae/abu-dhabi/abu-dhabi-deploys-ai-to-detect-7-key-risks-at-construction-sites-1.500789472"
+    ]
+   ],
+   "lines": [
+    [
+     "Emma",
+     "The city of Abu Dhabi plans to start a new AI system for building sites."
+    ],
+    [
+     "Mike",
+     "Who is making it?"
+    ],
+    [
+     "Emma",
+     "A city government office. The name is VISTA."
+    ],
+    [
+     "Mike",
+     "What does it do?"
+    ],
+    [
+     "Emma",
+     "Many sensors at the sites send data. The AI checks the data day and night."
+    ],
+    [
+     "Mike",
+     "And it looks for risk?"
+    ],
+    [
+     "Emma",
+     "Yes. It looks for safety risk, like workers without helmets."
+    ],
+    [
+     "Mike",
+     "So, it finds a risk before an accident happens?"
+    ],
+    [
+     "Emma",
+     "Yes, exactly. It tries to find the risk early. Then it sends an alert."
+    ],
+    [
+     "Mike",
+     "What is an alert?"
+    ],
+    [
+     "Emma",
+     "It is a quick message. For example, an alert about a crane that is too heavy."
+    ],
+    [
+     "Mike",
+     "Does it watch anything else?"
+    ],
+    [
+     "Emma",
+     "Yes. It also watches noise and air near homes."
+    ],
+    [
+     "Mike",
+     "That is good for safety. When will it start?"
+    ],
+    [
+     "Emma",
+     "The report says early 2027. So, it is not working yet."
+    ],
+    [
+     "Mike",
+     "Does the AI decide everything?"
+    ],
+    [
+     "Emma",
+     "No. For helmets, the AI only makes a first check."
+    ],
+    [
+     "Mike",
+     "Then who decides?"
+    ],
+    [
+     "Emma",
+     "Inspectors and supervisors make the final decision."
+    ],
+    [
+     "Mike",
+     "So, the AI sends the alert, and people decide."
+    ],
+    [
+     "Emma",
+     "Yes, exactly. But we have only one news report, so we do not know how well it works."
+    ],
+    [
+     "Mike",
+     "I see. I want to hear more facts later."
+    ]
+   ],
+   "start": 65.15
+  },
+  {
+   "id": "wrapup",
+   "title": "Today's Point",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Today's point: AI can find safety risk and send an alert, but people make the final decision."
+    ],
+    [
+     "Mike",
+     "Thank you for listening. See you tomorrow."
+    ],
+    [
+     "Emma",
+     "Goodbye, everyone."
+    ]
+   ],
+   "start": 166.97
+  }
+ ],
+ "marks": {
+  "summary": 0.0,
+  "vocab": 22.41
+ },
+ "duration": 183.0
+}
