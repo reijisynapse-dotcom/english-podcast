@@ -1,0 +1,176 @@
+{
+ "date": "2026-12-22",
+ "title": "Dec 22: An AI Agent Sorts Work Requests",
+ "pubdate": "Tue, 22 Dec 2026 04:28:49 +0900",
+ "summary_ja": [
+  "12月22日の英語ニュースです。今日の話題は、仕事の依頼を仕分けるAIです。",
+  "アトラシアンは、管理ツールのJiraに届く依頼に優先順位をつけ、担当へ回すAIを発表しました。",
+  "どの変更に人の承認が必要かは、チームが決められます。",
+  "それでは英語で聞いてみましょう。"
+ ],
+ "vocab": [
+  {
+   "word": "request",
+   "ja": "依頼、お願い",
+   "example": "I sent a request for a new computer."
+  },
+  {
+   "word": "priority",
+   "ja": "優先順位",
+   "example": "My family is my top priority."
+  },
+  {
+   "word": "approve",
+   "ja": "承認する",
+   "example": "My boss will approve the plan tomorrow."
+  }
+ ],
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "Hello and Today's Topic",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Hello, everyone. Welcome to Easy English, AI News. I'm Emma."
+    ],
+    [
+     "Mike",
+     "And I'm Mike. It's Tuesday, December 22nd."
+    ],
+    [
+     "Emma",
+     "Today, we talk about AI that sorts work requests."
+    ]
+   ],
+   "start": 49.43
+  },
+  {
+   "id": "triage",
+   "title": "Atlassian's AI Agent for Jira",
+   "refs": [
+    [
+     "Atlassian公式ブログ：Jira Triage Agentの発表（12/16、英語）",
+     "https://www.atlassian.com/blog/jira/introducing-jira-triage-agent"
+    ]
+   ],
+   "lines": [
+    [
+     "Mike",
+     "What is a work request?"
+    ],
+    [
+     "Emma",
+     "It is a message asking a team for help. For example, a user finds a problem in an app."
+    ],
+    [
+     "Mike",
+     "Teams get many requests, right?"
+    ],
+    [
+     "Emma",
+     "Yes. And sorting them takes time."
+    ],
+    [
+     "Mike",
+     "So, what is the news?"
+    ],
+    [
+     "Emma",
+     "A software company called Atlassian has a new AI helper. It works inside Jira, a tool for managing tasks."
+    ],
+    [
+     "Mike",
+     "What does the AI do with a new request?"
+    ],
+    [
+     "Emma",
+     "It gives the request a priority. It also sends it to the right team or person."
+    ],
+    [
+     "Mike",
+     "Priority means how important it is, right?"
+    ],
+    [
+     "Emma",
+     "Yes. A job with high priority should come first."
+    ],
+    [
+     "Mike",
+     "How does the AI know that?"
+    ],
+    [
+     "Emma",
+     "It looks at past work and the team's rules. It can also find requests that look the same."
+    ],
+    [
+     "Mike",
+     "So, you mean the AI does the first sorting for the team?"
+    ],
+    [
+     "Emma",
+     "Yes, exactly."
+    ],
+    [
+     "Mike",
+     "Can it change things without asking people?"
+    ],
+    [
+     "Emma",
+     "The team can decide that. For some changes, a person must approve them first."
+    ],
+    [
+     "Mike",
+     "Who can use it?"
+    ],
+    [
+     "Emma",
+     "Teams with Jira Cloud can use it. They also need Rovo, the company's AI service."
+    ],
+    [
+     "Mike",
+     "Does it always do a good job?"
+    ],
+    [
+     "Emma",
+     "We do not know yet. This is the company's own news. It does not show test results."
+    ],
+    [
+     "Mike",
+     "I see. So, teams should check its work at first."
+    ],
+    [
+     "Emma",
+     "I think so, too."
+    ]
+   ],
+   "start": 66.48
+  },
+  {
+   "id": "wrapup",
+   "title": "Today's Point",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Today's point: AI can sort requests and set priority, and teams choose what people approve."
+    ],
+    [
+     "Mike",
+     "Thank you for listening. See you tomorrow."
+    ],
+    [
+     "Emma",
+     "Goodbye, everyone."
+    ]
+   ],
+   "start": 173.32
+  }
+ ],
+ "marks": {
+  "summary": 0.0,
+  "vocab": 22.9
+ },
+ "duration": 189.0
+}
