@@ -1,0 +1,172 @@
+{
+ "date": "2026-12-23",
+ "title": "Dec 23: Tencent Tests a Low-Cost AI Model",
+ "pubdate": "Wed, 23 Dec 2026 04:40:00 +0900",
+ "summary_ja": [
+  "12月23日の英語ニュースです。今日の話題は、費用をおさえた中国のAIモデルです。",
+  "テンセントは、事務作業向けの小型AI「Hy4.1 Flash」の公開テストを始めました。",
+  "上位モデルのHy4より少し高い性能で、費用は12分の1だと同社は説明しています。",
+  "それでは英語で聞いてみましょう。"
+ ],
+ "vocab": [
+  {
+   "word": "cost",
+   "ja": "費用、かかるお金",
+   "example": "The cost of the trip is low."
+  },
+  {
+   "word": "task",
+   "ja": "作業、仕事",
+   "example": "This task takes ten minutes."
+  },
+  {
+   "word": "test",
+   "ja": "試す、テスト",
+   "example": "We will test the new app today."
+  }
+ ],
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "Hello and Today's Topic",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Hello, everyone. Welcome to Easy English, AI News. I'm Emma."
+    ],
+    [
+     "Mike",
+     "And I'm Mike. It's Wednesday, December 23rd."
+    ],
+    [
+     "Emma",
+     "Today, we talk about a new AI model from China. Its cost is low."
+    ]
+   ],
+   "start": 54.38
+  },
+  {
+   "id": "tencent",
+   "title": "Tencent's Small AI Model",
+   "refs": [
+    [
+     "TechNode：テンセントがHy4.1 Flashのベータ版を公開（12/22、英語）",
+     "https://technode.com/2026/12/22/tencent-opens-hy4-1-flash-beta-claiming-better-performance-at-one-twelfth-the-cost-of-hy4/"
+    ],
+    [
+     "TokenPost：テンセントがHy4.1 Flashのテストを開始（12/21、英語）",
+     "https://www.tokenpost.com/news/technology/79479"
+    ]
+   ],
+   "lines": [
+    [
+     "Mike",
+     "Which company made it?"
+    ],
+    [
+     "Emma",
+     "Tencent. It is a big technology company in China."
+    ],
+    [
+     "Mike",
+     "What is the news?"
+    ],
+    [
+     "Emma",
+     "Tencent started a test of a new AI model. Its name is Hy four point one Flash."
+    ],
+    [
+     "Mike",
+     "Why is it special?"
+    ],
+    [
+     "Emma",
+     "It is small and fast. It is made for everyday office work."
+    ],
+    [
+     "Mike",
+     "What is a task, in this case?"
+    ],
+    [
+     "Emma",
+     "A task is a piece of work. For example, making slides or fixing a table of numbers."
+    ],
+    [
+     "Mike",
+     "And what about the cost?"
+    ],
+    [
+     "Emma",
+     "Tencent says the cost is only one twelfth of its bigger model."
+    ],
+    [
+     "Mike",
+     "That is very cheap! Is it also good?"
+    ],
+    [
+     "Emma",
+     "The company says it works a little better on office tasks."
+    ],
+    [
+     "Mike",
+     "So, you mean the small model is cheap and still good?"
+    ],
+    [
+     "Emma",
+     "Yes, exactly. But this is what the company says."
+    ],
+    [
+     "Mike",
+     "Can everyone try it?"
+    ],
+    [
+     "Emma",
+     "No. Only a limited number of people can join the test. They use a tool called WorkBuddy."
+    ],
+    [
+     "Mike",
+     "Are there test results from other people?"
+    ],
+    [
+     "Emma",
+     "The news does not show any. We do not know the price, either."
+    ],
+    [
+     "Mike",
+     "I see. So we should wait for more tests."
+    ],
+    [
+     "Emma",
+     "I think so, too."
+    ]
+   ],
+   "start": 73.25
+  },
+  {
+   "id": "wrapup",
+   "title": "Today's Point",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Today's point: Tencent says its new small AI model does office tasks well at a low cost."
+    ],
+    [
+     "Mike",
+     "But the test is small. Thank you for listening. See you tomorrow."
+    ],
+    [
+     "Emma",
+     "Goodbye, everyone."
+    ]
+   ],
+   "start": 162.5
+  }
+ ],
+ "marks": {
+  "summary": 0.0,
+  "vocab": 29.34
+ },
+ "duration": 179.8
+}
