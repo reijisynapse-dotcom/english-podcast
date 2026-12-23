@@ -1,0 +1,172 @@
+{
+ "date": "2026-12-24",
+ "title": "Dec 24: AI Checks Progress at Building Sites",
+ "pubdate": "Thu, 24 Dec 2026 04:22:00 +0900",
+ "summary_ja": [
+  "12月24日の英語ニュースです。今日の話題は、工事現場の進み具合をAIで確認する会社です。",
+  "AI Clearingは、ドローンの写真をAIで調べ、現場と設計図をくらべます。",
+  "同社は、3200万ドルの資金を集めたと発表しました。売上が伸びているとも説明しています。",
+  "それでは英語で聞いてみましょう。"
+ ],
+ "vocab": [
+  {
+   "word": "progress",
+   "ja": "進み具合、進歩",
+   "example": "We can see the progress of the work."
+  },
+  {
+   "word": "compare",
+   "ja": "くらべる",
+   "example": "Let's compare the two plans."
+  },
+  {
+   "word": "plan",
+   "ja": "計画、設計図",
+   "example": "The plan is easy to read."
+  }
+ ],
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "Hello and Today's Topic",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Hello, everyone. Welcome to Easy English, AI News. I'm Emma."
+    ],
+    [
+     "Mike",
+     "And I'm Mike. It's Thursday, December 24th."
+    ],
+    [
+     "Emma",
+     "Today, we talk about AI that checks a building site. A company just got new money."
+    ]
+   ],
+   "start": 50.13
+  },
+  {
+   "id": "aiclearing",
+   "title": "AI Clearing Gets New Money",
+   "refs": [
+    [
+     "tech.eu：AI Clearingが3200万ドルのシリーズBを調達（12/16、英語）",
+     "https://tech.eu/2026/12/16/ai-clearing-lands-32m-series-b-after-near-sevenfold-us-revenue-growth/"
+    ],
+    [
+     "Construction Dive：建設スタートアップ6社の資金調達（12/23、英語）",
+     "https://www.constructiondive.com/news/6-contech-firms-raise-188-million-2026/886724/"
+    ]
+   ],
+   "lines": [
+    [
+     "Mike",
+     "What is the company?"
+    ],
+    [
+     "Emma",
+     "Its name is AI Clearing. It makes software for big building projects."
+    ],
+    [
+     "Mike",
+     "What does the software do?"
+    ],
+    [
+     "Emma",
+     "A drone takes pictures of the site from the sky. Then the AI uses them."
+    ],
+    [
+     "Mike",
+     "What does the AI do with the pictures?"
+    ],
+    [
+     "Emma",
+     "It can compare the real site with the plan. Then it shows the progress."
+    ],
+    [
+     "Mike",
+     "So, you mean it checks if the work is on time?"
+    ],
+    [
+     "Emma",
+     "Yes, exactly. It can also find problems early."
+    ],
+    [
+     "Mike",
+     "Why is that useful?"
+    ],
+    [
+     "Emma",
+     "A big site is very wide. It is hard to check every place."
+    ],
+    [
+     "Mike",
+     "What is the news?"
+    ],
+    [
+     "Emma",
+     "The company got 32 million dollars from investors. A group called Future Energy Ventures led it."
+    ],
+    [
+     "Mike",
+     "What will it do with the money?"
+    ],
+    [
+     "Emma",
+     "It says it will make the product better and grow in new markets."
+    ],
+    [
+     "Mike",
+     "Is the business going well?"
+    ],
+    [
+     "Emma",
+     "The company says its sales in the United States grew about seven times in two years."
+    ],
+    [
+     "Mike",
+     "That is a big number. Is it true?"
+    ],
+    [
+     "Emma",
+     "We do not know. This is what the company says. The news does not show the real sales."
+    ],
+    [
+     "Mike",
+     "I see. So we should wait for real results."
+    ],
+    [
+     "Emma",
+     "I think so, too."
+    ]
+   ],
+   "start": 69.89
+  },
+  {
+   "id": "wrapup",
+   "title": "Today's Point",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Today's point: AI Clearing uses drone pictures to compare a site with its plan and show the progress."
+    ],
+    [
+     "Mike",
+     "And the company says it is growing fast. Thank you for listening. See you tomorrow."
+    ],
+    [
+     "Emma",
+     "Goodbye, everyone."
+    ]
+   ],
+   "start": 161.26
+  }
+ ],
+ "marks": {
+  "summary": 0.0,
+  "vocab": 25.58
+ },
+ "duration": 181.1
+}
