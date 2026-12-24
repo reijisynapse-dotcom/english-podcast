@@ -1,0 +1,183 @@
+{
+ "date": "2026-12-25",
+ "title": "Dec 25: Meta's AI Helpers Talk to Each Other",
+ "pubdate": "Fri, 25 Dec 2026 04:30:00 +0900",
+ "summary_ja": [
+  "12月25日の英語ニュースです。今日の話題は、Metaが発表した、AI同士が連絡を取り合う新機能です。",
+  "Metaの個人向けAI「Muse」は、友人や同僚のMuseとつながり、予定の調整などを進めます。共有する内容は本人が決め、やりとりも確認できます。",
+  "それでは英語で聞いてみましょう。"
+ ],
+ "vocab": [
+  {
+   "word": "connect",
+   "ja": "つなぐ、つながる",
+   "example": "I want to connect with my team."
+  },
+  {
+   "word": "share",
+   "ja": "共有する、分け合う",
+   "example": "Please share the file with me."
+  },
+  {
+   "word": "control",
+   "ja": "管理する、決める力",
+   "example": "You control who can see it."
+  }
+ ],
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "Hello and Today's Topic",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Hello, everyone. Welcome to Easy English, AI News. I'm Emma."
+    ],
+    [
+     "Mike",
+     "And I'm Mike. It's Friday, December 25th."
+    ],
+    [
+     "Emma",
+     "Today, we talk about AI helpers that talk to each other. Meta has a new feature."
+    ]
+   ],
+   "start": 51.31
+  },
+  {
+   "id": "musenetwork",
+   "title": "Muse Network",
+   "refs": [
+    [
+     "Meta：Muse Networkの発表（12/21、英語）",
+     "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+    ],
+    [
+     "SiliconANGLE：MuseどうしがつながるMuse Network（12/21、英語）",
+     "https://siliconangle.com/2026/12/21/metas-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-on-shared-goals/"
+    ],
+    [
+     "TechRepublic：Muse Networkで知っておくこと（12/22、英語）",
+     "https://www.techrepublic.com/article/news-meta-muse-network-ai-agents/"
+    ]
+   ],
+   "lines": [
+    [
+     "Mike",
+     "What is the feature?"
+    ],
+    [
+     "Emma",
+     "Meta has an AI helper called Muse. The new feature is called Muse Network."
+    ],
+    [
+     "Mike",
+     "What does it do?"
+    ],
+    [
+     "Emma",
+     "Your Muse can connect with the Muse of a friend or a coworker."
+    ],
+    [
+     "Mike",
+     "And then?"
+    ],
+    [
+     "Emma",
+     "The two helpers work on a shared goal. For example, they can plan a dinner."
+    ],
+    [
+     "Mike",
+     "So, you mean they find a good day for both people?"
+    ],
+    [
+     "Emma",
+     "Yes, exactly. They check the calendars for you."
+    ],
+    [
+     "Mike",
+     "Can it help at work, too?"
+    ],
+    [
+     "Emma",
+     "Meta says yes. Coworkers can connect their helpers. A helper can make a follow-up message, and you check it first."
+    ],
+    [
+     "Mike",
+     "That sounds easy. But is it safe?"
+    ],
+    [
+     "Emma",
+     "Meta says you stay in control. You choose who to connect with."
+    ],
+    [
+     "Mike",
+     "Can the helper share everything?"
+    ],
+    [
+     "Emma",
+     "No. You decide what it can share with each person."
+    ],
+    [
+     "Mike",
+     "What if the helper needs more information?"
+    ],
+    [
+     "Emma",
+     "Meta says it asks you first. You can also read the talk between the helpers."
+    ],
+    [
+     "Mike",
+     "That is good. Can anyone use it?"
+    ],
+    [
+     "Emma",
+     "News reports say you can invite only some people, like Facebook friends. Both people must say yes."
+    ],
+    [
+     "Mike",
+     "Is there anything we do not know?"
+    ],
+    [
+     "Emma",
+     "Yes. Meta did not give numbers about users or prices."
+    ],
+    [
+     "Mike",
+     "I see. Some people may worry about privacy."
+    ],
+    [
+     "Emma",
+     "I think that is true. We should watch how it works in real life."
+    ]
+   ],
+   "start": 70.88
+  },
+  {
+   "id": "wrapup",
+   "title": "Today's Point",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Today's point: Meta's AI helpers can now talk to each other, and you control what they share."
+    ],
+    [
+     "Mike",
+     "Thank you for listening. See you tomorrow."
+    ],
+    [
+     "Emma",
+     "Goodbye, everyone."
+    ]
+   ],
+   "start": 174.81
+  }
+ ],
+ "marks": {
+  "summary": 0.0,
+  "vocab": 25.9
+ },
+ "duration": 190.2
+}
