@@ -1,0 +1,175 @@
+{
+ "date": "2026-12-26",
+ "title": "Dec 26: Amazon Lets an AI Helper Show Products",
+ "pubdate": "Sat, 26 Dec 2026 04:28:45 +0900",
+ "summary_ja": [
+  "12月26日の英語ニュースです。今日の話題は、AmazonとInstinctの提携です。",
+  "Instinctの利用者は、Amazonの商品の提案を受けられます。購入は、Amazonのアプリかサイトで行います。Amazonは以前、他社のAIを断っていました。",
+  "それでは英語で聞いてみましょう。"
+ ],
+ "vocab": [
+  {
+   "word": "product",
+   "ja": "商品、製品",
+   "example": "I want to find a good product."
+  },
+  {
+   "word": "agree",
+   "ja": "同意する、合意する",
+   "example": "We agree on the plan."
+  },
+  {
+   "word": "limit",
+   "ja": "制限、上限",
+   "example": "There is a limit for each user."
+  }
+ ],
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "Hello and Today's Topic",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Hello, everyone. Welcome to Easy English, AI News. I'm Emma."
+    ],
+    [
+     "Mike",
+     "And I'm Mike. It's Saturday, December 26th."
+    ],
+    [
+     "Emma",
+     "Today, we talk about shopping with an AI helper. Amazon made a new deal."
+    ]
+   ],
+   "start": 48.23
+  },
+  {
+   "id": "amazoninstinct",
+   "title": "Amazon and Instinct",
+   "refs": [
+    [
+     "Retail Dive：Amazonが受け入れた外部の買い物AI（12/22、英語）",
+     "https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/"
+    ],
+    [
+     "Fortune：AmazonとInstinctの提携（12/21、英語）",
+     "https://fortune.com/2026/12/21/amazon-allows-personal-ai-agent-instinct-to-tap-its-online-store-for-shopping-recommendations"
+    ],
+    [
+     "Neowin：MuseをAmazonが止めた後のInstinctとの提携（12/21、英語）",
+     "https://www.neowin.net/news/after-blocking-metas-muse-amazon-opens-its-product-listings-to-instinct-ai/"
+    ]
+   ],
+   "lines": [
+    [
+     "Mike",
+     "What is the news?"
+    ],
+    [
+     "Emma",
+     "Amazon made a deal with a company called Instinct. Its AI helper talks with you by text message."
+    ],
+    [
+     "Mike",
+     "What can the helper do?"
+    ],
+    [
+     "Emma",
+     "It can show you Amazon products. You can ask for a gift or a new chair."
+    ],
+    [
+     "Mike",
+     "Can it buy the product for me?"
+    ],
+    [
+     "Emma",
+     "Not all the way. To buy, you go to the Amazon app or website."
+    ],
+    [
+     "Mike",
+     "So, you mean Amazon keeps the last step?"
+    ],
+    [
+     "Emma",
+     "Yes, exactly. Amazon keeps the last step."
+    ],
+    [
+     "Mike",
+     "Why is this news?"
+    ],
+    [
+     "Emma",
+     "Amazon did not agree with other AI helpers before. Earlier this year, it blocked Meta's helper, Muse."
+    ],
+    [
+     "Mike",
+     "So this is a big change."
+    ],
+    [
+     "Emma",
+     "Maybe. The founder of Instinct says it is the first deal like this for a personal helper."
+    ],
+    [
+     "Mike",
+     "Why does Amazon agree now?"
+    ],
+    [
+     "Emma",
+     "Amazon says more people ask AI helpers for shopping ideas."
+    ],
+    [
+     "Mike",
+     "Is there a limit?"
+    ],
+    [
+     "Emma",
+     "Yes. One limit is the last step. Also, reports say the deal is for users in the United States."
+    ],
+    [
+     "Mike",
+     "Do we know about the money side?"
+    ],
+    [
+     "Emma",
+     "No. The news reports do not give details about fees or ads."
+    ],
+    [
+     "Mike",
+     "I see. Amazon makes money from ads, right?"
+    ],
+    [
+     "Emma",
+     "Yes. One expert says Amazon wants some control. I think we should watch what happens next."
+    ]
+   ],
+   "start": 67.15
+  },
+  {
+   "id": "wrapup",
+   "title": "Today's Point",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Today's point: Amazon agreed to work with an outside AI helper, but Amazon still keeps the last step."
+    ],
+    [
+     "Mike",
+     "Thank you for listening. See you tomorrow."
+    ],
+    [
+     "Emma",
+     "Goodbye, everyone."
+    ]
+   ],
+   "start": 169.82
+  }
+ ],
+ "marks": {
+  "summary": 0.0,
+  "vocab": 22.53
+ },
+ "duration": 186.8
+}
