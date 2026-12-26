@@ -1,0 +1,167 @@
+{
+ "date": "2026-12-27",
+ "title": "Dec 27: Baidu's AI Helper Tracks Work for You",
+ "pubdate": "Sun, 27 Dec 2026 04:21:00 +0900",
+ "summary_ja": [
+  "12月27日の英語ニュースです。今日の話題は、中国のBaiduが発表した仕事用のAIアシスタント、Xiaodaです。",
+  "変更や期限を知らせ、会議のあとの作業も追いかけます。今は、PC版の試用の申し込みを受け付けている段階です。",
+  "それでは英語で聞いてみましょう。"
+ ],
+ "vocab": [
+  {
+   "word": "remind",
+   "ja": "思い出させる、知らせる",
+   "example": "Please remind me about the meeting."
+  },
+  {
+   "word": "deadline",
+   "ja": "期限、締め切り",
+   "example": "The deadline is next Friday."
+  },
+  {
+   "word": "update",
+   "ja": "最新の情報、更新",
+   "example": "I will send you an update today."
+  }
+ ],
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "Hello and Today's Topic",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Hello, everyone. Welcome to Easy English, AI News. I'm Emma."
+    ],
+    [
+     "Mike",
+     "And I'm Mike. It's Sunday, December 27th."
+    ],
+    [
+     "Emma",
+     "Today, we talk about a work helper from Baidu. It can help you before you ask."
+    ]
+   ],
+   "start": 48.89
+  },
+  {
+   "id": "xiaoda",
+   "title": "Baidu's Xiaoda",
+   "refs": [
+    [
+     "人人都是产品经理：百度の企業向けAI「小搭」が試用を開始（12/24、中国語）",
+     "https://www.woshipm.com/ai/6516122.html"
+    ],
+    [
+     "AIbase：Baidu XiaodaのPC版の試用を開始（12/24、英語）",
+     "https://www.aibase.com/news/33088"
+    ],
+    [
+     "AiCoin：Baiduの企業向けAIエージェントの方針（12/24、英語）",
+     "https://www.aicoin.com/en/article/564413"
+    ]
+   ],
+   "lines": [
+    [
+     "Mike",
+     "What is the news?"
+    ],
+    [
+     "Emma",
+     "Baidu showed a new AI helper called Xiaoda. It is made for companies."
+    ],
+    [
+     "Mike",
+     "What does it do?"
+    ],
+    [
+     "Emma",
+     "It watches your work. It can remind you when something changes."
+    ],
+    [
+     "Mike",
+     "Can you give me an example?"
+    ],
+    [
+     "Emma",
+     "Yes. You ask it to watch a deadline. If the deadline changes, it will tell you."
+    ],
+    [
+     "Mike",
+     "What about meetings?"
+    ],
+    [
+     "Emma",
+     "Before a meeting, it shows the old notes. After the meeting, it checks the tasks."
+    ],
+    [
+     "Mike",
+     "So, you mean it follows the work for you?"
+    ],
+    [
+     "Emma",
+     "Yes, exactly. It follows the work and sends an update."
+    ],
+    [
+     "Mike",
+     "Can it do many jobs at once?"
+    ],
+    [
+     "Emma",
+     "Baidu says yes. It sends an update on each job. You can also change a job while it works."
+    ],
+    [
+     "Mike",
+     "Can everyone use it now?"
+    ],
+    [
+     "Emma",
+     "No. Now, people can only apply for a test version on a computer."
+    ],
+    [
+     "Mike",
+     "Do we know the price?"
+    ],
+    [
+     "Emma",
+     "No. We also do not know who can join the test."
+    ],
+    [
+     "Mike",
+     "Is the helper really so good?"
+    ],
+    [
+     "Emma",
+     "We do not know yet. These are Baidu's own words. I think we should wait for real users."
+    ]
+   ],
+   "start": 67.44
+  },
+  {
+   "id": "wrapup",
+   "title": "Today's Point",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Today's point: Baidu's new helper can remind you about changes and follow your tasks. It is still in a test."
+    ],
+    [
+     "Mike",
+     "Thank you for listening. See you tomorrow."
+    ],
+    [
+     "Emma",
+     "Goodbye, everyone."
+    ]
+   ],
+   "start": 149.7
+  }
+ ],
+ "marks": {
+  "summary": 0.0,
+  "vocab": 21.99
+ },
+ "duration": 166.2
+}
