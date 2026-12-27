@@ -1,0 +1,167 @@
+{
+ "date": "2026-12-28",
+ "title": "Dec 28: A To-Do App Starts Working with AI Chat",
+ "pubdate": "Mon, 28 Dec 2026 04:30:00 +0900",
+ "summary_ja": [
+  "12月28日の英語ニュースです。今日は、タスク管理アプリのThingsが、ChatGPTなどのAIチャットとつながった話です。",
+  "スマホではAIにプロジェクトを作らせられ、Macでは一覧も読めます。今は公開ベータで、設定で有効にします。",
+  "それでは英語で聞いてみましょう。"
+ ],
+ "vocab": [
+  {
+   "word": "access",
+   "ja": "利用の権限、アクセス",
+   "example": "I have access to the files."
+  },
+  {
+   "word": "project",
+   "ja": "プロジェクト、計画された仕事",
+   "example": "This project starts next week."
+  },
+  {
+   "word": "setting",
+   "ja": "設定",
+   "example": "Please check the setting on your phone."
+  }
+ ],
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "Hello and Today's Topic",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Hello, everyone. Welcome to Easy English, AI News. I'm Emma."
+    ],
+    [
+     "Mike",
+     "And I'm Mike. It's Monday, December 28th."
+    ],
+    [
+     "Emma",
+     "Today, we talk about a to-do app. Now it works with AI chat."
+    ]
+   ],
+   "start": 49.35
+  },
+  {
+   "id": "things",
+   "title": "Things Works with AI Chat",
+   "refs": [
+    [
+     "9to5Mac：Things 3.26がChatGPTとClaudeに対応（12/22、英語）",
+     "https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/"
+    ],
+    [
+     "iThinkDifferent：ThingsがiPhoneとMacでChatGPTやClaudeとつながる（12/23、英語）",
+     "https://www.ithinkdiff.com/things-3-chatgpt-claude-mcp/"
+    ]
+   ],
+   "lines": [
+    [
+     "Mike",
+     "Which app is it?"
+    ],
+    [
+     "Emma",
+     "It is Things. It is a popular to-do app for Apple devices."
+    ],
+    [
+     "Mike",
+     "What is new?"
+    ],
+    [
+     "Emma",
+     "The new version, Things 3.26, works with AI chat apps. Two examples are ChatGPT and Claude."
+    ],
+    [
+     "Mike",
+     "What can the AI do?"
+    ],
+    [
+     "Emma",
+     "On a phone, you can ask it to make a new project. It adds the to-dos for you."
+    ],
+    [
+     "Mike",
+     "Can you give me an example?"
+    ],
+    [
+     "Emma",
+     "Yes. You say, plan my trip. The AI makes a project with one to-do for each reservation."
+    ],
+    [
+     "Mike",
+     "Can it read my old to-dos?"
+    ],
+    [
+     "Emma",
+     "Not on a phone. It only works with the things you make in that chat."
+    ],
+    [
+     "Mike",
+     "So, you mean it can add, but it cannot read?"
+    ],
+    [
+     "Emma",
+     "Yes, exactly. On a Mac, the AI can also read your lists and move your to-dos."
+    ],
+    [
+     "Mike",
+     "Is it easy to start?"
+    ],
+    [
+     "Emma",
+     "You turn it on in the settings. At first, it is off."
+    ],
+    [
+     "Mike",
+     "Is there anything to be careful about?"
+    ],
+    [
+     "Emma",
+     "Yes. On a Mac, the AI app gets full access to your lists. The reports say the AI company can keep what the AI reads in the chat."
+    ],
+    [
+     "Mike",
+     "Is the new function finished?"
+    ],
+    [
+     "Emma",
+     "Not yet. It is a public beta. That means it is still a test version."
+    ],
+    [
+     "Mike",
+     "I think I will check the settings and the access first."
+    ]
+   ],
+   "start": 66.74
+  },
+  {
+   "id": "wrapup",
+   "title": "Today's Point",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Today's point: Things now works with AI chat. You choose when to turn it on."
+    ],
+    [
+     "Mike",
+     "Thank you for listening. See you tomorrow."
+    ],
+    [
+     "Emma",
+     "Goodbye, everyone."
+    ]
+   ],
+   "start": 165.76
+  }
+ ],
+ "marks": {
+  "summary": 0.0,
+  "vocab": 22.7
+ },
+ "duration": 179.6
+}
