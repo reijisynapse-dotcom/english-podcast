@@ -1,0 +1,171 @@
+{
+ "date": "2026-12-29",
+ "title": "Dec 29: ChatGPT Takes Meeting Notes on a Mac",
+ "pubdate": "Tue, 29 Dec 2026 04:40:00 +0900",
+ "summary_ja": [
+  "12月29日の英語ニュースです。今日は、ChatGPTのMac版に会議のメモを取る機能が加わった話です。",
+  "会議の音声から要約とやることの一覧を作ります。参加者全員の同意が必要で、一部のプランで先に使えます。",
+  "それでは英語で聞いてみましょう。"
+ ],
+ "vocab": [
+  {
+   "word": "meeting",
+   "ja": "会議、打ち合わせ",
+   "example": "We have a meeting at three."
+  },
+  {
+   "word": "note",
+   "ja": "メモ、記録",
+   "example": "I take a note of the date."
+  },
+  {
+   "word": "permission",
+   "ja": "許可、同意",
+   "example": "You need permission to use this room."
+  }
+ ],
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "Hello and Today's Topic",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Hello, everyone. Welcome to Easy English, AI News. I'm Emma."
+    ],
+    [
+     "Mike",
+     "And I'm Mike. It's Tuesday, December 29th."
+    ],
+    [
+     "Emma",
+     "Today, we talk about meeting notes. ChatGPT can now make them for you."
+    ]
+   ],
+   "start": 46.04
+  },
+  {
+   "id": "meetings",
+   "title": "ChatGPT Takes Meeting Notes",
+   "refs": [
+    [
+     "OpenAIヘルプ：ChatGPTのMeetingsプラグイン（英語）",
+     "https://help.openai.com/en/articles/20001546"
+    ],
+    [
+     "Impress Watch：OpenAI「dots」、会議の文字起こし・議事録作成に対応（12/23）",
+     "https://www.watch.impress.co.jp/docs/news/2167229.html"
+    ],
+    [
+     "Neowin：ChatGPTのAIが会議を聞いて作業を進める（12/23、英語）",
+     "https://www.neowin.net/news/chatgpts-always-on-ai-agents-can-now-follow-your-meetings-and-act-on-them/"
+    ]
+   ],
+   "lines": [
+    [
+     "Mike",
+     "Is this a new tool?"
+    ],
+    [
+     "Emma",
+     "It is a new feature in ChatGPT for Mac. OpenAI calls it the Meetings plugin."
+    ],
+    [
+     "Mike",
+     "What does it do?"
+    ],
+    [
+     "Emma",
+     "It listens to your meeting. Then it writes a short summary."
+    ],
+    [
+     "Mike",
+     "Does it do anything else?"
+    ],
+    [
+     "Emma",
+     "Yes. It also makes a list of action items. An action item is a job someone must do after the meeting."
+    ],
+    [
+     "Mike",
+     "So, you mean it writes the meeting notes and the to-do list?"
+    ],
+    [
+     "Emma",
+     "Yes, exactly. It saves them on a private page."
+    ],
+    [
+     "Mike",
+     "Does the AI join the call?"
+    ],
+    [
+     "Emma",
+     "No. It listens through your Mac. It does not join the call."
+    ],
+    [
+     "Mike",
+     "Can I use it without telling people?"
+    ],
+    [
+     "Emma",
+     "No. OpenAI says you must tell everyone first. You need their permission."
+    ],
+    [
+     "Mike",
+     "That makes sense. What happens to the sound?"
+    ],
+    [
+     "Emma",
+     "OpenAI says it deletes the sound after the notes are ready."
+    ],
+    [
+     "Mike",
+     "Can everyone use it now?"
+    ],
+    [
+     "Emma",
+     "Not yet. It is a beta. Only some plans can use it, and some companies need an administrator to turn it on."
+    ],
+    [
+     "Mike",
+     "Is there anything else to remember?"
+    ],
+    [
+     "Emma",
+     "Yes. OpenAI says to check the notes before you use them."
+    ],
+    [
+     "Mike",
+     "I think I will always check the action items."
+    ]
+   ],
+   "start": 65.12
+  },
+  {
+   "id": "wrapup",
+   "title": "Today's Point",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Today's point: ChatGPT can write meeting notes and action items. Ask for permission first, and check the notes."
+    ],
+    [
+     "Mike",
+     "Thank you for listening. See you tomorrow."
+    ],
+    [
+     "Emma",
+     "Goodbye, everyone."
+    ]
+   ],
+   "start": 159.58
+  }
+ ],
+ "marks": {
+  "summary": 0.0,
+  "vocab": 20.91
+ },
+ "duration": 176.9
+}
