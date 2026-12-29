@@ -1,0 +1,163 @@
+{
+ "date": "2026-12-30",
+ "title": "Dec 30: Google's AI Will Not Help Break Codes",
+ "pubdate": "Wed, 30 Dec 2026 04:27:37 +0900",
+ "summary_ja": [
+  "12月30日の英語ニュースです。今日は、GoogleがAIのGeminiに、暗号を破る手伝いを断る安全策を加えた話です。",
+  "新しい2つのモデルが対象です。正当な依頼まで断る場合があると、Googleは説明しています。",
+  "それでは英語で聞いてみましょう。"
+ ],
+ "vocab": [
+  {
+   "word": "request",
+   "ja": "依頼、頼み",
+   "example": "I have a small request for you."
+  },
+  {
+   "word": "protect",
+   "ja": "守る、保護する",
+   "example": "We protect our data with a password."
+  },
+  {
+   "word": "research",
+   "ja": "研究、調査",
+   "example": "She does research on new tools."
+  }
+ ],
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "Hello and Today's Topic",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Hello, everyone. Welcome to Easy English, AI News. I'm Emma."
+    ],
+    [
+     "Mike",
+     "And I'm Mike. It's Wednesday, December 30th."
+    ],
+    [
+     "Emma",
+     "Today, we talk about a new safety rule in Google's AI. It is about secret codes."
+    ]
+   ],
+   "start": 47.14
+  },
+  {
+   "id": "codes",
+   "title": "Gemini and Secret Codes",
+   "refs": [
+    [
+     "Neowin：GoogleがGeminiに暗号を破らせない安全策を導入（12/27、英語）",
+     "https://www.neowin.net/news/google-rolls-out-new-gemini-safeguards-to-prevent-ai-from-breaking-encryption/"
+    ],
+    [
+     "Unite.AI：Google DeepMind、Geminiの暗号攻撃への協力を制限（12/27、英語）",
+     "https://unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks"
+    ]
+   ],
+   "lines": [
+    [
+     "Mike",
+     "What did Google do?"
+    ],
+    [
+     "Emma",
+     "Google added new safety tools to its AI, Gemini. They are for two new models, Gemini Carbon and Gemini Neon."
+    ],
+    [
+     "Mike",
+     "What do the tools do?"
+    ],
+    [
+     "Emma",
+     "They stop the AI from helping people break codes. These codes protect our data, like bank information."
+    ],
+    [
+     "Mike",
+     "So, you mean the AI will say no to this kind of request?"
+    ],
+    [
+     "Emma",
+     "Yes, exactly. It will say no to a request that helps break a code. It also covers some math research that could make codes less safe."
+    ],
+    [
+     "Mike",
+     "Why now?"
+    ],
+    [
+     "Emma",
+     "Computers are getting stronger. So codes must get stronger too. Earlier this month, US security agencies asked companies to get ready."
+    ],
+    [
+     "Mike",
+     "Can people still use Gemini for code work?"
+    ],
+    [
+     "Emma",
+     "Yes. Google says people can still use it to protect software and to check security."
+    ],
+    [
+     "Mike",
+     "Is the rule perfect?"
+    ],
+    [
+     "Emma",
+     "No. Google says it may sometimes refuse a good request by mistake. But it says only a small number of requests will be affected."
+    ],
+    [
+     "Mike",
+     "What about people who do security research?"
+    ],
+    [
+     "Emma",
+     "They can apply to a special program. Then they can use more powerful tools."
+    ],
+    [
+     "Mike",
+     "Is the rule already working?"
+    ],
+    [
+     "Emma",
+     "Google says the safety tools have started. It will also update its rules for using the AI."
+    ],
+    [
+     "Mike",
+     "Can we see how well it works?"
+    ],
+    [
+     "Emma",
+     "Not yet. This is what Google says. I think we need to wait and see."
+    ]
+   ],
+   "start": 66.65
+  },
+  {
+   "id": "wrapup",
+   "title": "Today's Point",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Today's point: Google's new AI will say no to requests that break codes. Some good requests may be refused by mistake."
+    ],
+    [
+     "Mike",
+     "Thank you for listening. See you tomorrow."
+    ],
+    [
+     "Emma",
+     "Goodbye, everyone."
+    ]
+   ],
+   "start": 179.42
+  }
+ ],
+ "marks": {
+  "summary": 0.0,
+  "vocab": 21.05
+ },
+ "duration": 197.7
+}
