@@ -1,0 +1,163 @@
+{
+ "date": "2027-01-01",
+ "title": "Jan 1: Samsung Tests an AI Helper for Office Work",
+ "pubdate": "Fri, 01 Jan 2027 04:45:00 +0900",
+ "summary_ja": [
+  "1月1日の英語ニュースです。今日は、サムスン電子が社内で使い始めた、事務の仕事を手伝うAIエージェントの話です。",
+  "報道によると、パソコンのファイル作業や、ウェブサイトでの作業を手伝います。会社の正式な発表ではなく、業界関係者の話をもとにした報道です。",
+  "それでは英語で聞いてみましょう。"
+ ],
+ "vocab": [
+  {
+   "word": "task",
+   "ja": "作業、仕事",
+   "example": "I have three tasks to finish today."
+  },
+  {
+   "word": "office",
+   "ja": "事務所、オフィス",
+   "example": "My office is near the station."
+  },
+  {
+   "word": "staff",
+   "ja": "スタッフ、社員",
+   "example": "The staff are friendly at this shop."
+  }
+ ],
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "Hello and Today's Topic",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Hello, everyone. Welcome to Easy English, AI News. I'm Emma."
+    ],
+    [
+     "Mike",
+     "And I'm Mike. It's Friday, January 1st. Happy New Year!"
+    ],
+    [
+     "Emma",
+     "Happy New Year! Today, we talk about a new AI helper for office work at Samsung."
+    ]
+   ],
+   "start": 51.09
+  },
+  {
+   "id": "spica",
+   "title": "A New AI Helper at Samsung",
+   "refs": [
+    [
+     "SBS Biz：サムスン電子が社内業務用のAIエージェントを導入（12/29、韓国語）",
+     "https://biz.sbs.co.kr/article/20000355517"
+    ],
+    [
+     "マネートゥデイ：サムスン電子DX部門が事務支援AI「SPICA」を導入（12/29、韓国語）",
+     "https://www.mt.co.kr/industry/2026/12/29/2026122917320068467"
+    ],
+    [
+     "iNews24：サムスン電子が初の業務用AIエージェントを導入（12/29、韓国語）",
+     "https://inews24.com/view/9993007"
+    ],
+    [
+     "亜洲経済：サムスン電子が初の社内AIエージェント「SPICA」を導入（12/29、韓国語）",
+     "https://www.ajunews.com/view/20261229172608856"
+    ]
+   ],
+   "lines": [
+    [
+     "Mike",
+     "What is the news?"
+    ],
+    [
+     "Emma",
+     "Samsung Electronics has a new AI helper for its staff. Its name is SPICA."
+    ],
+    [
+     "Mike",
+     "Who can use it?"
+    ],
+    [
+     "Emma",
+     "Staff in the division for phones, TVs, and home appliances. News reports say they got it this month."
+    ],
+    [
+     "Mike",
+     "What does it do?"
+    ],
+    [
+     "Emma",
+     "It helps with simple office tasks. For example, it can book a meeting room."
+    ],
+    [
+     "Mike",
+     "Can it do other tasks?"
+    ],
+    [
+     "Emma",
+     "Yes. One version works on the computer and helps with files. Another version works in the web browser and helps with websites."
+    ],
+    [
+     "Mike",
+     "So, you mean it does small jobs for people?"
+    ],
+    [
+     "Emma",
+     "Yes, exactly. The staff tell it the task in their own words."
+    ],
+    [
+     "Mike",
+     "Why is this news?"
+    ],
+    [
+     "Emma",
+     "Reports say it is the first AI helper for general office work at Samsung. Before, the company used AI tools for coding."
+    ],
+    [
+     "Mike",
+     "Will other parts of the company use it?"
+    ],
+    [
+     "Emma",
+     "Maybe. The reports say Samsung will think about it later. Nothing is decided."
+    ],
+    [
+     "Mike",
+     "Does Samsung say this officially?"
+    ],
+    [
+     "Emma",
+     "Not yet. The news comes from industry sources and one Samsung official. We do not know how well the tool works."
+    ]
+   ],
+   "start": 71.92
+  },
+  {
+   "id": "wrapup",
+   "title": "Today's Point",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Today's point: Samsung has a new AI helper for office tasks. The news is not official yet, so we should wait for more facts."
+    ],
+    [
+     "Mike",
+     "Thank you for listening. See you tomorrow."
+    ],
+    [
+     "Emma",
+     "Goodbye, everyone!"
+    ]
+   ],
+   "start": 163.25
+  }
+ ],
+ "marks": {
+  "summary": 0.0,
+  "vocab": 24.57
+ },
+ "duration": 181.6
+}
