@@ -1,0 +1,155 @@
+{
+ "date": "2026-12-31",
+ "title": "Dec 31: A Free AI Tool Plans Your Home",
+ "pubdate": "Thu, 31 Dec 2026 09:42:21 +0900",
+ "summary_ja": [
+  "12月31日の英語ニュースです。今日は、AIとの会話から3Dの家の設計を作れる、無料ツールの話です。",
+  "ロンドンの会社Arcadium 3Dが、新しい機能を発表しました。効果は、会社自身の説明です。",
+  "それでは英語で聞いてみましょう。"
+ ],
+ "vocab": [
+  {
+   "word": "design",
+   "ja": "設計、設計する",
+   "example": "I want to design a small house."
+  },
+  {
+   "word": "idea",
+   "ja": "考え、アイデア",
+   "example": "She has a good idea for dinner."
+  },
+  {
+   "word": "free",
+   "ja": "無料の",
+   "example": "This app is free for everyone."
+  }
+ ],
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "Hello and Today's Topic",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Hello, everyone. Welcome to Easy English, AI News. I'm Emma."
+    ],
+    [
+     "Mike",
+     "And I'm Mike. It's Thursday, December 31st."
+    ],
+    [
+     "Emma",
+     "Today, we talk about a free tool. It uses AI to help you design a home."
+    ]
+   ],
+   "start": 47.06
+  },
+  {
+   "id": "tool",
+   "title": "A Free Tool for Home Design",
+   "refs": [
+    [
+     "Arcadium 3D：新機能「Create with AI」の発表（12/30、英語）",
+     "https://www.globenewswire.com/news-release/2026/12/30/3428562/0/en/arcadium-3d-turns-ai-home-ideas-into-real-editable-3d-designs-with-no-design-skills-needed.html"
+    ]
+   ],
+   "lines": [
+    [
+     "Mike",
+     "What is the tool?"
+    ],
+    [
+     "Emma",
+     "It is called Arcadium 3D. A company in London makes it. You use it in your web browser."
+    ],
+    [
+     "Mike",
+     "What is new?"
+    ],
+    [
+     "Emma",
+     "There is a new feature called Create with AI. First, you talk about your idea for a home with an AI, like ChatGPT, Claude, or Gemini."
+    ],
+    [
+     "Mike",
+     "And then?"
+    ],
+    [
+     "Emma",
+     "Then the tool makes a three-D house from that talk. You can change the rooms, the doors, and the windows."
+    ],
+    [
+     "Mike",
+     "So, you mean an idea becomes a plan on the screen?"
+    ],
+    [
+     "Emma",
+     "Yes, exactly. You can also add furniture, and plan a kitchen or a garden."
+    ],
+    [
+     "Mike",
+     "Can I show it to other people?"
+    ],
+    [
+     "Emma",
+     "Yes. You can share a link. People can open it without an account."
+    ],
+    [
+     "Mike",
+     "Is it free?"
+    ],
+    [
+     "Emma",
+     "The company says the tool is free. But it does not say if the new feature has any limit."
+    ],
+    [
+     "Mike",
+     "Why does the company say it is useful?"
+    ],
+    [
+     "Emma",
+     "It says many people have an idea for a home, but they cannot draw a plan. This tool can help them start."
+    ],
+    [
+     "Mike",
+     "Is the design ready to build?"
+    ],
+    [
+     "Emma",
+     "I don't think so. The news says nothing about building rules or safety checks. You still need an expert."
+    ],
+    [
+     "Emma",
+     "This news comes from the company, so we do not know how well it works yet."
+    ]
+   ],
+   "start": 65.98
+  },
+  {
+   "id": "wrapup",
+   "title": "Today's Point",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Today's point: a free AI tool can turn your home idea into a design. The company says it is useful, but we should check it."
+    ],
+    [
+     "Mike",
+     "Thank you for listening. See you tomorrow."
+    ],
+    [
+     "Emma",
+     "Goodbye, everyone. Happy New Year!"
+    ]
+   ],
+   "start": 163.01
+  }
+ ],
+ "marks": {
+  "summary": 0.0,
+  "vocab": 21.92
+ },
+ "duration": 182.6
+}
