@@ -1,0 +1,167 @@
+{
+ "date": "2027-01-02",
+ "title": "Jan 2: Xiaomi's Robot AI Works in a Factory",
+ "pubdate": "Sat, 02 Jan 2027 04:30:00 +0900",
+ "summary_ja": [
+  "1月2日の英語ニュースです。今日は、中国のシャオミが発表した、ロボット用の新しいAIの話です。",
+  "電気自動車の工場で、2台のロボットが20時間、箱を折り続けたといいます。会社自身の発表で、ほかの人による確認はまだ分かっていません。",
+  "それでは英語で聞いてみましょう。"
+ ],
+ "vocab": [
+  {
+   "word": "robot",
+   "ja": "ロボット",
+   "example": "A robot can carry heavy boxes."
+  },
+  {
+   "word": "factory",
+   "ja": "工場",
+   "example": "He works in a car factory."
+  },
+  {
+   "word": "test",
+   "ja": "試験、テスト",
+   "example": "We had a short test today."
+  }
+ ],
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "Hello and Today's Topic",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Hello, everyone. Welcome to Easy English, AI News. I'm Emma."
+    ],
+    [
+     "Mike",
+     "And I'm Mike. It's Saturday, January 2nd."
+    ],
+    [
+     "Emma",
+     "Today, we talk about a new robot AI from Xiaomi."
+    ]
+   ],
+   "start": 46.64
+  },
+  {
+   "id": "xiaomi",
+   "title": "A Robot AI from Xiaomi",
+   "refs": [
+    [
+     "Pandaily：Xiaomi-Robotics-2が20時間の工場試験（12/30、英語）",
+     "https://pandaily.com/xiaomi-robotics-2-embodied-model-20-hour-factory-run"
+    ],
+    [
+     "Interesting Engineering：Xiaomiの汎用ロボットAI（12/30、英語）",
+     "https://interestingengineering.com/ai-robotics/xiaomi-robotics-2-general-purpose-robot-foundation-model"
+    ],
+    [
+     "AI Affairs：Xiaomiがロボット用モデルを公開予定（12/30、英語）",
+     "https://www.aiaffairs.com/technology/xiaomi-robotics-2-factory-run-open-source/"
+    ]
+   ],
+   "lines": [
+    [
+     "Mike",
+     "What is the news?"
+    ],
+    [
+     "Emma",
+     "Xiaomi is a big technology company in China. It has a new AI for robots. The name is Xiaomi-Robotics-2."
+    ],
+    [
+     "Mike",
+     "What can it do?"
+    ],
+    [
+     "Emma",
+     "The company says one AI can do many tasks. The robot listens to words and then works."
+    ],
+    [
+     "Mike",
+     "Did Xiaomi test it in a factory?"
+    ],
+    [
+     "Emma",
+     "Yes. Two robots worked in a car factory for 20 hours."
+    ],
+    [
+     "Mike",
+     "What did they do?"
+    ],
+    [
+     "Emma",
+     "They folded boxes. They folded more than 3,000 boxes, and people did not need to help."
+    ],
+    [
+     "Mike",
+     "So, you mean the robots worked almost all day?"
+    ],
+    [
+     "Emma",
+     "Yes, exactly. They worked almost a full day."
+    ],
+    [
+     "Mike",
+     "Can the robot do other jobs?"
+    ],
+    [
+     "Emma",
+     "Xiaomi says it can also do laundry at home. But that was a short test."
+    ],
+    [
+     "Mike",
+     "Is it perfect?"
+    ],
+    [
+     "Emma",
+     "No. In a bigger test, the robot finished about half of the tasks."
+    ],
+    [
+     "Mike",
+     "So, it still makes mistakes?"
+    ],
+    [
+     "Emma",
+     "Yes. And these results come from Xiaomi. We do not know if other people checked them."
+    ],
+    [
+     "Mike",
+     "Can everyone use this AI?"
+    ],
+    [
+     "Emma",
+     "Not yet. Xiaomi plans to share it, but it gave no date."
+    ]
+   ],
+   "start": 63.63
+  },
+  {
+   "id": "wrapup",
+   "title": "Today's Point",
+   "refs": [],
+   "lines": [
+    [
+     "Emma",
+     "Today's point: Xiaomi says its robot AI worked in a factory for 20 hours. The results come from the company, so we should wait for more tests."
+    ],
+    [
+     "Mike",
+     "Thank you for listening. See you tomorrow."
+    ],
+    [
+     "Emma",
+     "Goodbye, everyone!"
+    ]
+   ],
+   "start": 152.65
+  }
+ ],
+ "marks": {
+  "summary": 0.0,
+  "vocab": 22.96
+ },
+ "duration": 173.2
+}
